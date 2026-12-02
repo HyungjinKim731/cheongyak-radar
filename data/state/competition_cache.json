@@ -3239,37 +3239,160 @@
   "available": true
  },
  "apt:2026000591:2026000591": {
-  "types": [],
-  "rank1_supply": null,
-  "rank1_req": null,
-  "rank1_avg": null,
-  "rank1_max": null,
+  "types": [
+   {
+    "type": "059.9906A",
+    "supply": 4,
+    "req": 9,
+    "rates": {
+     "해당지역": "(△2)",
+     "기타지역": "3.50"
+    }
+   },
+   {
+    "type": "059.2735B",
+    "supply": 9,
+    "req": 8,
+    "rates": {
+     "해당지역": "(△9)",
+     "기타지역": "(△1)"
+    }
+   },
+   {
+    "type": "059.2599C",
+    "supply": 2,
+    "req": 2,
+    "rates": {
+     "해당지역": "(△1)",
+     "기타지역": "1.00"
+    }
+   },
+   {
+    "type": "059.1615D",
+    "supply": 1,
+    "req": 3,
+    "rates": {
+     "해당지역": "(△1)",
+     "기타지역": "3.00"
+    }
+   },
+   {
+    "type": "084.5869A",
+    "supply": 9,
+    "req": 1,
+    "rates": {
+     "해당지역": "(△9)",
+     "기타지역": "(△8)"
+    }
+   },
+   {
+    "type": "084.6433B",
+    "supply": 9,
+    "req": 3,
+    "rates": {
+     "해당지역": "(△8)",
+     "기타지역": "(△6)"
+    }
+   },
+   {
+    "type": "084.9848C",
+    "supply": 1,
+    "req": 1,
+    "rates": {
+     "해당지역": "1.00",
+     "기타지역": "-"
+    }
+   }
+  ],
+  "rank1_supply": 35,
+  "rank1_req": 27,
+  "rank1_avg": 0.77,
+  "rank1_max": 3.5,
   "score_min": null,
   "score_max": null,
   "score_avg": null,
-  "available": false
+  "available": true
  },
  "apt:2026000585:2026000585": {
-  "types": [],
-  "rank1_supply": null,
-  "rank1_req": null,
-  "rank1_avg": null,
-  "rank1_max": null,
+  "types": [
+   {
+    "type": "059.8728",
+    "supply": 7,
+    "req": 314,
+    "rates": {
+     "해당지역": "15.86",
+     "기타지역": "-"
+    }
+   },
+   {
+    "type": "071.9348",
+    "supply": 21,
+    "req": 162,
+    "rates": {
+     "해당지역": "3.48",
+     "기타지역": "-"
+    }
+   },
+   {
+    "type": "084.9614",
+    "supply": 13,
+    "req": 103,
+    "rates": {
+     "해당지역": "4.15",
+     "기타지역": "-"
+    }
+   }
+  ],
+  "rank1_supply": 41,
+  "rank1_req": 579,
+  "rank1_avg": 14.12,
+  "rank1_max": 15.86,
   "score_min": null,
   "score_max": null,
   "score_avg": null,
-  "available": false
+  "available": true
  },
  "apt:2026000575:2026000575": {
-  "types": [],
-  "rank1_supply": null,
-  "rank1_req": null,
-  "rank1_avg": null,
-  "rank1_max": null,
+  "types": [
+   {
+    "type": "059.9600A",
+    "supply": 57,
+    "req": 4886,
+    "rates": {
+     "해당지역": "74.82",
+     "기타지역": "167.52",
+     "기타경기": "243.09"
+    }
+   },
+   {
+    "type": "059.7100B",
+    "supply": 15,
+    "req": 1125,
+    "rates": {
+     "해당지역": "55.00",
+     "기타지역": "159.57",
+     "기타경기": "210.33"
+    }
+   },
+   {
+    "type": "059.1400C",
+    "supply": 19,
+    "req": 1072,
+    "rates": {
+     "해당지역": "48.67",
+     "기타지역": "118.00",
+     "기타경기": "155.00"
+    }
+   }
+  ],
+  "rank1_supply": 91,
+  "rank1_req": 7083,
+  "rank1_avg": 77.84,
+  "rank1_max": 243.09,
   "score_min": null,
   "score_max": null,
   "score_avg": null,
-  "available": false
+  "available": true
  },
  "remndr:2026930048:2026930048": {
   "types": [],
@@ -3358,6 +3481,72 @@
    }
   ],
   "rank1_supply": 4,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": true
+ },
+ "remndr:2026910311:2026910311": {
+  "types": [
+   {
+    "type": "071.8178",
+    "supply": 2,
+    "req": 0,
+    "rates": {}
+   }
+  ],
+  "rank1_supply": 2,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": true
+ },
+ "remndr:2026910302:2026910302": {
+  "types": [
+   {
+    "type": "066.8113",
+    "supply": 1,
+    "req": 0,
+    "rates": {}
+   },
+   {
+    "type": "068.9883",
+    "supply": 1,
+    "req": 0,
+    "rates": {}
+   }
+  ],
+  "rank1_supply": 2,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": true
+ },
+ "remndr:2026910301:2026910301": {
+  "types": [
+   {
+    "type": "084.9800A",
+    "supply": 2,
+    "req": 0,
+    "rates": {}
+   },
+   {
+    "type": "084.9900C",
+    "supply": 1,
+    "req": 0,
+    "rates": {}
+   }
+  ],
+  "rank1_supply": 3,
   "rank1_req": null,
   "rank1_avg": null,
   "rank1_max": null,
