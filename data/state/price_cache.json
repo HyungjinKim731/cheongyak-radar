@@ -6224,5 +6224,125 @@
     "SUPLY_HSHLDCO": 27
    }
   ]
+ },
+ "apt:2026000618:2026000618": {
+  "v": 2,
+  "models": [
+   {
+    "HOUSE_TY": "049.9881 ",
+    "SUPLY_AR": "70.2764",
+    "LTTOT_TOP_AMOUNT": "55700",
+    "SUPLY_HSHLDCO": 1,
+    "SPSPLY_HSHLDCO": 2
+   },
+   {
+    "HOUSE_TY": "059.9942A",
+    "SUPLY_AR": "84.0902",
+    "LTTOT_TOP_AMOUNT": "73500",
+    "SUPLY_HSHLDCO": 2,
+    "SPSPLY_HSHLDCO": 2
+   },
+   {
+    "HOUSE_TY": "074.9930 ",
+    "SUPLY_AR": "104.2502",
+    "LTTOT_TOP_AMOUNT": "86200",
+    "SUPLY_HSHLDCO": 2,
+    "SPSPLY_HSHLDCO": 1
+   },
+   {
+    "HOUSE_TY": "084.9956A",
+    "SUPLY_AR": "118.1551",
+    "LTTOT_TOP_AMOUNT": "96200",
+    "SUPLY_HSHLDCO": 5,
+    "SPSPLY_HSHLDCO": 1
+   }
+  ]
+ },
+ "remndr:2026930049:2026930049": {
+  "v": 2,
+  "models": [
+   {
+    "HOUSE_TY": "084.9903C",
+    "SUPLY_AR": "109.4487",
+    "LTTOT_TOP_AMOUNT": "45700",
+    "SUPLY_HSHLDCO": 0,
+    "SPSPLY_HSHLDCO": 1
+   }
+  ]
+ },
+ "remndr:2026910313:2026910313": {
+  "v": 2,
+  "models": [
+   {
+    "HOUSE_TY": "084.9916A",
+    "LTTOT_TOP_AMOUNT": "171420",
+    "SUPLY_HSHLDCO": 289,
+    "SPSPLY_HSHLDCO": 0
+   },
+   {
+    "HOUSE_TY": "099.9965A",
+    "LTTOT_TOP_AMOUNT": "191440",
+    "SUPLY_HSHLDCO": 76,
+    "SPSPLY_HSHLDCO": 0
+   },
+   {
+    "HOUSE_TY": "148.9945E",
+    "LTTOT_TOP_AMOUNT": "316460",
+    "SUPLY_HSHLDCO": 1,
+    "SPSPLY_HSHLDCO": 0
+   },
+   {
+    "HOUSE_TY": "158.9937D",
+    "LTTOT_TOP_AMOUNT": "337600",
+    "SUPLY_HSHLDCO": 1,
+    "SPSPLY_HSHLDCO": 0
+   },
+   {
+    "HOUSE_TY": "162.9999C",
+    "LTTOT_TOP_AMOUNT": "347450",
+    "SUPLY_HSHLDCO": 4,
+    "SPSPLY_HSHLDCO": 0
+   }
+  ]
+ },
+ "remndr:2026910312:2026910312": {
+  "v": 2,
+  "models": [
+   {
+    "HOUSE_TY": "084.9970C",
+    "LTTOT_TOP_AMOUNT": "171210",
+    "SUPLY_HSHLDCO": 110,
+    "SPSPLY_HSHLDCO": 0
+   },
+   {
+    "HOUSE_TY": "084.9998F",
+    "LTTOT_TOP_AMOUNT": "171530",
+    "SUPLY_HSHLDCO": 68,
+    "SPSPLY_HSHLDCO": 0
+   },
+   {
+    "HOUSE_TY": "184.9968B",
+    "LTTOT_TOP_AMOUNT": "391150",
+    "SUPLY_HSHLDCO": 2,
+    "SPSPLY_HSHLDCO": 0
+   },
+   {
+    "HOUSE_TY": "188.9949A",
+    "LTTOT_TOP_AMOUNT": "401320",
+    "SUPLY_HSHLDCO": 2,
+    "SPSPLY_HSHLDCO": 0
+   }
+  ]
+ },
+ "remndr:2026910308:2026910308": {
+  "v": 2,
+  "models": [
+   {
+    "HOUSE_TY": "084.4447D",
+    "LTTOT_TOP_AMOUNT": "53900",
+    "SUPLY_HSHLDCO": 37,
+    "SPSPLY_HSHLDCO": 0
+   }
+  ]
  }
 }
