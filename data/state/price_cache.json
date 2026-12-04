@@ -6424,5 +6424,97 @@
     "SPSPLY_HSHLDCO": 5
    }
   ]
+ },
+ "apt:2026000621:2026000621": {
+  "v": 2,
+  "models": [
+   {
+    "HOUSE_TY": "059.0000A",
+    "SUPLY_AR": "83.3736",
+    "LTTOT_TOP_AMOUNT": "44807",
+    "SUPLY_HSHLDCO": 49,
+    "SPSPLY_HSHLDCO": 144
+   },
+   {
+    "HOUSE_TY": "059.0000B",
+    "SUPLY_AR": "83.3041",
+    "LTTOT_TOP_AMOUNT": "44770",
+    "SUPLY_HSHLDCO": 20,
+    "SPSPLY_HSHLDCO": 53
+   },
+   {
+    "HOUSE_TY": "074.0000A",
+    "SUPLY_AR": "104.1301",
+    "LTTOT_TOP_AMOUNT": "54283",
+    "SUPLY_HSHLDCO": 8,
+    "SPSPLY_HSHLDCO": 30
+   },
+   {
+    "HOUSE_TY": "084.0000A",
+    "SUPLY_AR": "118.1300",
+    "LTTOT_TOP_AMOUNT": "61581",
+    "SUPLY_HSHLDCO": 11,
+    "SPSPLY_HSHLDCO": 39
+   }
+  ]
+ },
+ "apt:2026000617:2026000617": {
+  "v": 2,
+  "models": [
+   {
+    "HOUSE_TY": "059.0000A",
+    "SUPLY_AR": "81.4736",
+    "LTTOT_TOP_AMOUNT": "44831",
+    "SUPLY_HSHLDCO": 70,
+    "SPSPLY_HSHLDCO": 199
+   },
+   {
+    "HOUSE_TY": "059.0000B",
+    "SUPLY_AR": "81.4057",
+    "LTTOT_TOP_AMOUNT": "44794",
+    "SUPLY_HSHLDCO": 38,
+    "SPSPLY_HSHLDCO": 105
+   },
+   {
+    "HOUSE_TY": "081.0000A",
+    "SUPLY_AR": "111.1992",
+    "LTTOT_TOP_AMOUNT": "59352",
+    "SUPLY_HSHLDCO": 20,
+    "SPSPLY_HSHLDCO": 66
+   },
+   {
+    "HOUSE_TY": "081.0000B",
+    "SUPLY_AR": "111.2399",
+    "LTTOT_TOP_AMOUNT": "59374",
+    "SUPLY_HSHLDCO": 11,
+    "SPSPLY_HSHLDCO": 35
+   }
+  ]
+ },
+ "apt:2026000595:2026000595": {
+  "v": 2,
+  "models": [
+   {
+    "HOUSE_TY": "059.9800A",
+    "SUPLY_AR": "80.5753",
+    "LTTOT_TOP_AMOUNT": "43950",
+    "SUPLY_HSHLDCO": 9,
+    "SPSPLY_HSHLDCO": 201
+   },
+   {
+    "HOUSE_TY": "059.9800B",
+    "SUPLY_AR": "80.7653",
+    "LTTOT_TOP_AMOUNT": "43000",
+    "SUPLY_HSHLDCO": 3,
+    "SPSPLY_HSHLDCO": 133
+   },
+   {
+    "HOUSE_TY": "084.9800 ",
+    "SUPLY_AR": "112.6637",
+    "LTTOT_TOP_AMOUNT": "56130",
+    "SUPLY_HSHLDCO": 8,
+    "SPSPLY_HSHLDCO": 210
+   }
+  ]
  }
 }

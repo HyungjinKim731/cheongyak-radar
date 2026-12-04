@@ -3565,5 +3565,29 @@
   "score_max": null,
   "score_avg": null,
   "available": false
+ },
+ "opt:2026940266:2026940266": {
+  "types": [
+   {
+    "type": "072.2757",
+    "supply": 25,
+    "req": 0,
+    "rates": {}
+   },
+   {
+    "type": "081.0413",
+    "supply": 27,
+    "req": 0,
+    "rates": {}
+   }
+  ],
+  "rank1_supply": 52,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": true
  }
 }
