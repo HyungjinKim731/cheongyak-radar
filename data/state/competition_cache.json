@@ -3589,5 +3589,94 @@
   "score_max": null,
   "score_avg": null,
   "available": true
+ },
+ "remndr:2026930049:2026930049": {
+  "types": [],
+  "rank1_supply": null,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": false
+ },
+ "remndr:2026910313:2026910313": {
+  "types": [
+   {
+    "type": "084.9916A",
+    "supply": 289,
+    "req": 0,
+    "rates": {}
+   },
+   {
+    "type": "099.9965A",
+    "supply": 76,
+    "req": 0,
+    "rates": {}
+   },
+   {
+    "type": "148.9945E",
+    "supply": 1,
+    "req": 0,
+    "rates": {}
+   },
+   {
+    "type": "158.9937D",
+    "supply": 1,
+    "req": 0,
+    "rates": {}
+   },
+   {
+    "type": "162.9999C",
+    "supply": 4,
+    "req": 0,
+    "rates": {}
+   }
+  ],
+  "rank1_supply": 371,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": true
+ },
+ "remndr:2026910312:2026910312": {
+  "types": [
+   {
+    "type": "084.9970C",
+    "supply": 110,
+    "req": 0,
+    "rates": {}
+   },
+   {
+    "type": "084.9998F",
+    "supply": 68,
+    "req": 0,
+    "rates": {}
+   },
+   {
+    "type": "184.9968B",
+    "supply": 2,
+    "req": 0,
+    "rates": {}
+   },
+   {
+    "type": "188.9949A",
+    "supply": 2,
+    "req": 0,
+    "rates": {}
+   }
+  ],
+  "rank1_supply": 182,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": true
  }
 }
