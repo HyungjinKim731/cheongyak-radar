@@ -3678,5 +3678,45 @@
   "score_max": null,
   "score_avg": null,
   "available": true
+ },
+ "apt:2026000612:2026000612": {
+  "types": [],
+  "rank1_supply": null,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": false
+ },
+ "apt:2026000611:2026000611": {
+  "types": [],
+  "rank1_supply": null,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": false
+ },
+ "remndr:2026910308:2026910308": {
+  "types": [
+   {
+    "type": "084.4447D",
+    "supply": 37,
+    "req": 0,
+    "rates": {}
+   }
+  ],
+  "rank1_supply": 37,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": true
  }
 }

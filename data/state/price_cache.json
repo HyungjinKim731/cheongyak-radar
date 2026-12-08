@@ -6516,5 +6516,16 @@
     "SPSPLY_HSHLDCO": 210
    }
   ]
+ },
+ "remndr:2026910320:2026910320": {
+  "v": 2,
+  "models": [
+   {
+    "HOUSE_TY": "111.5911A",
+    "LTTOT_TOP_AMOUNT": "66760",
+    "SUPLY_HSHLDCO": 5,
+    "SPSPLY_HSHLDCO": 0
+   }
+  ]
  }
 }
