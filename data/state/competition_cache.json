@@ -3308,9 +3308,9 @@
   "rank1_req": 27,
   "rank1_avg": 0.77,
   "rank1_max": 3.5,
-  "score_min": null,
-  "score_max": null,
-  "score_avg": null,
+  "score_min": 0,
+  "score_max": 35,
+  "score_avg": 16.2,
   "available": true
  },
  "apt:2026000585:2026000585": {
@@ -3680,15 +3680,52 @@
   "available": true
  },
  "apt:2026000612:2026000612": {
-  "types": [],
-  "rank1_supply": null,
-  "rank1_req": null,
-  "rank1_avg": null,
+  "types": [
+   {
+    "type": "059.9390A",
+    "supply": 147,
+    "req": 90,
+    "rates": {
+     "해당지역": "(△126)",
+     "기타지역": "(△57)"
+    }
+   },
+   {
+    "type": "059.8977B",
+    "supply": 100,
+    "req": 30,
+    "rates": {
+     "해당지역": "(△93)",
+     "기타지역": "(△70)"
+    }
+   },
+   {
+    "type": "071.8211B",
+    "supply": 111,
+    "req": 28,
+    "rates": {
+     "해당지역": "(△102)",
+     "기타지역": "(△83)"
+    }
+   },
+   {
+    "type": "084.7577A",
+    "supply": 104,
+    "req": 77,
+    "rates": {
+     "해당지역": "(△88)",
+     "기타지역": "(△27)"
+    }
+   }
+  ],
+  "rank1_supply": 462,
+  "rank1_req": 225,
+  "rank1_avg": 0.49,
   "rank1_max": null,
   "score_min": null,
   "score_max": null,
   "score_avg": null,
-  "available": false
+  "available": true
  },
  "apt:2026000611:2026000611": {
   "types": [],

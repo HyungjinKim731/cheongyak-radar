@@ -6527,5 +6527,34 @@
     "SPSPLY_HSHLDCO": 0
    }
   ]
+ },
+ "remndr:2026910315:2026910315": {
+  "v": 2,
+  "models": [
+   {
+    "HOUSE_TY": "059.9670A",
+    "LTTOT_TOP_AMOUNT": "57730",
+    "SUPLY_HSHLDCO": 1,
+    "SPSPLY_HSHLDCO": 0
+   },
+   {
+    "HOUSE_TY": "074.9857 ",
+    "LTTOT_TOP_AMOUNT": "75080",
+    "SUPLY_HSHLDCO": 6,
+    "SPSPLY_HSHLDCO": 0
+   },
+   {
+    "HOUSE_TY": "079.9780 ",
+    "LTTOT_TOP_AMOUNT": "82270",
+    "SUPLY_HSHLDCO": 9,
+    "SPSPLY_HSHLDCO": 0
+   },
+   {
+    "HOUSE_TY": "084.9932 ",
+    "LTTOT_TOP_AMOUNT": "85210",
+    "SUPLY_HSHLDCO": 5,
+    "SPSPLY_HSHLDCO": 0
+   }
+  ]
  }
 }
