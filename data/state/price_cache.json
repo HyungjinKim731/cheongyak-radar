@@ -6556,5 +6556,15 @@
     "SPSPLY_HSHLDCO": 0
    }
   ]
+ },
+ "opt:2026940269:2026940269": {
+  "v": 2,
+  "models": [
+   {
+    "HOUSE_TY": "105.2083 ",
+    "LTTOT_TOP_AMOUNT": "82,530",
+    "SUPLY_HSHLDCO": 6
+   }
+  ]
  }
 }
