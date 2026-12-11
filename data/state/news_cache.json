@@ -1,30 +1,14 @@
 {
  "아크메르 동탄 95": {
-  "fetched_at": "2026-12-10T18:33:18+09:00",
+  "fetched_at": "2026-12-11T16:38:18+09:00",
   "articles": [
    {
-    "title": "우리동 소식 목록 - 범계동 - 동안구청",
-    "source": "anyang.go.kr",
-    "date": "2026-12-06",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbDdnYURGWnh6djctcW1CWm5xTHJwZ0NBYllRZTZGYWZaV0c5TW9Wb1pxWTNycGlpWTNFYUF1S1lXUVlzT3laMk9KRmdyMTZ2MUlEbHh2VUdRM3VZYlkyMzVKaHA5ME00Y2lKRFlSZ1BwZEthMHFldTdkbkVPY0xTZE9Uc3dOSEFFQURTeW8zQ3dSWmdkbW9YY3A1M2ZpOWZiY1pMWHV6c2J6MFJ4a0hkWTc5S0MtOHZiSl9qYkZKX240WEg5aGh6dnZmdVU0NFR1QjRDSEtVLWt0UEwyZDNyTmdYUWo?oc=5",
-    "source_url": "https://www.anyang.go.kr",
-    "text": "우리동 소식 목록 - 범계동 - 동안구청  우리동 소식 목록 - 범계동 - 동안구청    안양시청 "
-   },
-   {
-    "title": "만안구청",
-    "source": "anyang.go.kr",
-    "date": "2026-12-06",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdk8yLU5YbUh2eVZteVVHaWhlVjBtWWh5SVJjWWtxZDBvSkFzQXVtWWxoM3dEeWFGd3pJUHBRT0ZJeDJfSkp0aGJFS2FOWFBlX3h1eS1nSENVNlZnT0V4QzluZ0RtVVhzR1otU3NfZlBsVWUzemcya241cTVxdUctazVqOF9lamN1aDFkdE9sRHVGSnpUdFJzTlJveERYN2xGNlhERVFXYmtCTTFVa3Q0eXVrRzN0Q3VlZ0FWWHg1azg0ZVRIWXkxUkFuSElCNkZ4eG9xanZ3NkV0SExYWVRjVVBUZw?oc=5",
-    "source_url": "https://www.anyang.go.kr",
-    "text": "만안구청  만안구청    안양시청 "
-   },
-   {
-    "title": "인천광역시 검단동 행정복지센터",
+    "title": "인천광역시 원당동 행정복지센터",
     "source": "geomdan.go.kr",
     "date": "2026-10-07",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYVhHT09LcDVHUVQ0VjRRMVlxMHJGUkwyUlcyYjBRZFlLNGQ5SHRmQmRqTTlCTng0a2pZbmxianhvT3JjY05EWUNCakU4d1Rwa0xYdG03ZGYtV0J3MzVjLXdrcUsxYzJ5T3V2T3dpalZPcndBM2lxVTg5Q2ZkVmNxbjU5Q01QNFdVNjV3OEIyNFIxZU0tMmRZZTRDNA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY2cyTnZwRGQxTnllRzVkbzRIWEd3ZUZXQnE3TTVBdV9ROUhSUzQteFdCMmZua3RZZW94ZG1nT3YtQWZfazl2b1Q0Si12WTc2TWRUU2NleWlVWTY5bVpHbXYyWk14bDlRNW9BYzViWlRNcjB0MElOQ2JBM2VYRmNFUzljYlA4Y1hDcGx3cFl4amhJQQ?oc=5",
     "source_url": "https://www.geomdan.go.kr",
-    "text": "인천광역시 검단동 행정복지센터  인천광역시 검단동 행정복지센터    인천광역시 검단구청 "
+    "text": "인천광역시 원당동 행정복지센터  인천광역시 원당동 행정복지센터    인천광역시 검단구청 "
    },
    {
     "title": "게시판 관리",
@@ -51,6 +35,14 @@
     "text": "게시판 관리  게시판 관리    화성시청 "
    },
    {
+    "title": "인천광역시 아라2동 행정복지센터",
+    "source": "geomdan.go.kr",
+    "date": "2026-10-02",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNzdlRExURUh4eHNJcTdUcHZyTkdSaVJXdmY5M3FRRGFaSjFRYlk5dlFZeXA4VGlkeDJsTGxoWUVweE9NNW90NThNX1FnZDNhQzZXWGhJUW01enZuem85NVZkWGh0SWdOS1o2bU1valJuMDlkY2JzcEpMVUxGa1BnQWtGbFpnbFFrbml3YjJFYw?oc=5",
+    "source_url": "https://www.geomdan.go.kr",
+    "text": "인천광역시 아라2동 행정복지센터  인천광역시 아라2동 행정복지센터    인천광역시 검단구청 "
+   },
+   {
     "title": "인천광역시 원당동 행정복지센터",
     "source": "geomdan.go.kr",
     "date": "2026-10-02",
@@ -65,19 +57,27 @@
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOblUyRldmcFIzWkU2QkhLVWxueUhJVW81aXU3TmVCeW1IQkR5amJuaHc1bGpuQzhEa3Y5STZpS25FUlVCNWpTSnlkTHhHbDUzcXlDNWd2cno3ck1GMmlObkhNd0FSNW1ZdFoyUFNkOEtqbGRkYVhWM2F2ZWEzTEstRGI3VWtHX0dXOXVj?oc=5",
     "source_url": "https://www.suwon.go.kr",
     "text": "수원특례시, 배달·대리운전 노동자 위한 ‘편의점 연계형쉼터’ 시범 운영  수원특례시, 배달·대리운전 노동자 위한 ‘편의점 연계형쉼터’ 시범 운영    수원특례시청 "
+   },
+   {
+    "title": "기타공고 상세 | 공고·입법예고 | 부천소식",
+    "source": "bucheon.go.kr",
+    "date": "2026-09-30",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLTFqTFJQQ01PV1BsbXpWRDRvYS1xcHo2SU1zTXAzWkgtUGV2a1h5NnpaOXdxcXRETEFrLXNiQ2dNMllITUZVQVh4dzI4VGM4eXVtdXRYbTVQemFIcXlyNGlpbWtBd096TEVTNnFfancySWdpSXlxVHlfdnRNdW5hWDUyanlQZUZrLVJiOExqQmplUXFZS1ZjREIwemhpQWVJR3ZqV3VnS0xmbllCRGdzSkpyVXo0OTVPNVhmTjJCZnhiSUNkaEF4dEpZVmpfZTZ2UDRBRFNmekc?oc=5",
+    "source_url": "https://www.bucheon.go.kr",
+    "text": "기타공고 상세 | 공고·입법예고 | 부천소식  기타공고 상세 | 공고·입법예고 | 부천소식    부천시청 "
    }
   ]
  },
  "아크메르 동탄 99": {
-  "fetched_at": "2026-12-10T18:33:17+09:00",
+  "fetched_at": "2026-12-11T16:38:17+09:00",
   "articles": [
    {
-    "title": "인천광역시 검단동 행정복지센터",
+    "title": "인천광역시 원당동 행정복지센터",
     "source": "geomdan.go.kr",
     "date": "2026-10-07",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYVhHT09LcDVHUVQ0VjRRMVlxMHJGUkwyUlcyYjBRZFlLNGQ5SHRmQmRqTTlCTng0a2pZbmxianhvT3JjY05EWUNCakU4d1Rwa0xYdG03ZGYtV0J3MzVjLXdrcUsxYzJ5T3V2T3dpalZPcndBM2lxVTg5Q2ZkVmNxbjU5Q01QNFdVNjV3OEIyNFIxZU0tMmRZZTRDNA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY2cyTnZwRGQxTnllRzVkbzRIWEd3ZUZXQnE3TTVBdV9ROUhSUzQteFdCMmZua3RZZW94ZG1nT3YtQWZfazl2b1Q0Si12WTc2TWRUU2NleWlVWTY5bVpHbXYyWk14bDlRNW9BYzViWlRNcjB0MElOQ2JBM2VYRmNFUzljYlA4Y1hDcGx3cFl4amhJQQ?oc=5",
     "source_url": "https://www.geomdan.go.kr",
-    "text": "인천광역시 검단동 행정복지센터  인천광역시 검단동 행정복지센터    인천광역시 검단구청 "
+    "text": "인천광역시 원당동 행정복지센터  인천광역시 원당동 행정복지센터    인천광역시 검단구청 "
    },
    {
     "title": "게시판 관리",
@@ -96,18 +96,18 @@
     "text": "동탄구청 > 행정복지센터 > 동탄8동 > 새소식  동탄구청 > 행정복지센터 > 동탄8동 > 새소식    화성시청 "
    },
    {
-    "title": "인천광역시 원당동 행정복지센터",
+    "title": "인천광역시 아라2동 행정복지센터",
     "source": "geomdan.go.kr",
     "date": "2026-10-02",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXpsTFJaN052djFMWHNRUkNIYURKb1JESGhKTGdITm1DNnJOcDFBam00SG9PUDlESzBYSVByNjdOWk5wYzlieHNYZ2pySlM1TXJaNnVzNVpqVlNVbzc5U1QycEY2MUc5MFN1MWdaTURuU0pIeVpHYldJU196TG9iMFNwdDloZnpKRG9fSUJnMjZ3QQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNzdlRExURUh4eHNJcTdUcHZyTkdSaVJXdmY5M3FRRGFaSjFRYlk5dlFZeXA4VGlkeDJsTGxoWUVweE9NNW90NThNX1FnZDNhQzZXWGhJUW01enZuem85NVZkWGh0SWdOS1o2bU1valJuMDlkY2JzcEpMVUxGa1BnQWtGbFpnbFFrbml3YjJFYw?oc=5",
     "source_url": "https://www.geomdan.go.kr",
-    "text": "인천광역시 원당동 행정복지센터  인천광역시 원당동 행정복지센터    인천광역시 검단구청 "
+    "text": "인천광역시 아라2동 행정복지센터  인천광역시 아라2동 행정복지센터    인천광역시 검단구청 "
    },
    {
     "title": "인천광역시 원당동 행정복지센터",
     "source": "geomdan.go.kr",
-    "date": "2026-09-29",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlFuUHptYmlpNi1mSVZBREM1QXRlaWRBZnV5dnpfaEZ4azZqSC1WQkdVWk9yV0dYT185aXVSUHlFUzY1TklVNFdYc0hJcjczV1M2QmpBbGpmY0pFWHFmZnMwTzRyeEN2WVJPU0pUWl9fN1ZMbGo3OVVaQXRNc0lTT3ctMzlCZmVFZVRDaGVLMU94ZjhpWGViQnJtSQ?oc=5",
+    "date": "2026-10-02",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXpsTFJaN052djFMWHNRUkNIYURKb1JESGhKTGdITm1DNnJOcDFBam00SG9PUDlESzBYSVByNjdOWk5wYzlieHNYZ2pySlM1TXJaNnVzNVpqVlNVbzc5U1QycEY2MUc5MFN1MWdaTURuU0pIeVpHYldJU196TG9iMFNwdDloZnpKRG9fSUJnMjZ3QQ?oc=5",
     "source_url": "https://www.geomdan.go.kr",
     "text": "인천광역시 원당동 행정복지센터  인천광역시 원당동 행정복지센터    인천광역시 검단구청 "
    },
@@ -138,7 +138,7 @@
   ]
  },
  "고덕강일지구 3단지 토지임대부(본청약)": {
-  "fetched_at": "2026-12-10T18:32:54+09:00",
+  "fetched_at": "2026-12-11T16:37:36+09:00",
   "articles": [
    {
     "title": "주택분양",
@@ -183,16 +183,8 @@
   ]
  },
  "화성 향남 롯데캐슬 시그니처": {
-  "fetched_at": "2026-12-10T18:33:19+09:00",
+  "fetched_at": "2026-12-11T16:38:18+09:00",
   "articles": [
-   {
-    "title": "우리동 소식 목록 - 범계동 - 동안구청",
-    "source": "anyang.go.kr",
-    "date": "2026-12-06",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbDdnYURGWnh6djctcW1CWm5xTHJwZ0NBYllRZTZGYWZaV0c5TW9Wb1pxWTNycGlpWTNFYUF1S1lXUVlzT3laMk9KRmdyMTZ2MUlEbHh2VUdRM3VZYlkyMzVKaHA5ME00Y2lKRFlSZ1BwZEthMHFldTdkbkVPY0xTZE9Uc3dOSEFFQURTeW8zQ3dSWmdkbW9YY3A1M2ZpOWZiY1pMWHV6c2J6MFJ4a0hkWTc5S0MtOHZiSl9qYkZKX240WEg5aGh6dnZmdVU0NFR1QjRDSEtVLWt0UEwyZDNyTmdYUWo?oc=5",
-    "source_url": "https://www.anyang.go.kr",
-    "text": "우리동 소식 목록 - 범계동 - 동안구청  우리동 소식 목록 - 범계동 - 동안구청    안양시청 "
-   },
    {
     "title": "동행정복지센터공지",
     "source": "goyang.go.kr",
@@ -212,7 +204,7 @@
   ]
  },
  "GTX운정중앙역 시티프라디움 3단지(후속사업)": {
-  "fetched_at": "2026-12-10T18:32:56+09:00",
+  "fetched_at": "2026-12-11T16:37:39+09:00",
   "articles": [
    {
     "title": "주택특별공급",
@@ -225,11 +217,11 @@
   ]
  },
  "GTX운정중앙역 시티프라디움 4단지(후속사업)": {
-  "fetched_at": "2026-12-10T18:32:56+09:00",
+  "fetched_at": "2026-12-11T16:37:38+09:00",
   "articles": []
  },
  "시흥거모지구 S-1블록 공공분양(본청약)": {
-  "fetched_at": "2026-12-10T01:31:03+09:00",
+  "fetched_at": "2026-12-11T16:37:37+09:00",
   "articles": [
    {
     "title": "한국토지주택공사(LH), 시흥거모지구 S-1블록 공공분양주택 300호 공급",
@@ -242,23 +234,23 @@
   ]
  },
  "의정부우정 A2블록 공공분양주택(본청약)": {
-  "fetched_at": "2026-12-10T18:32:51+09:00",
+  "fetched_at": "2026-12-11T16:37:32+09:00",
   "articles": []
  },
  "남양주진접2지구 A-4블록 신혼희망타운(공공분양) 잔여세대 추가입주자모집공고": {
-  "fetched_at": "2026-12-10T18:32:51+09:00",
+  "fetched_at": "2026-12-11T16:37:33+09:00",
   "articles": []
  },
  "양주회천지구 A-26블록 공공분양주택": {
-  "fetched_at": "2026-12-10T18:32:52+09:00",
+  "fetched_at": "2026-12-11T16:37:34+09:00",
   "articles": []
  },
  "시흥하중지구 A-4블록 신혼희망타운(공공분양) 추가입주자모집": {
-  "fetched_at": "2026-12-10T18:32:53+09:00",
+  "fetched_at": "2026-12-11T16:37:35+09:00",
   "articles": []
  },
  "광명 시티프라디움 에듀하임": {
-  "fetched_at": "2026-12-10T18:33:00+09:00",
+  "fetched_at": "2026-12-11T16:38:00+09:00",
   "articles": [
    {
     "title": "광명 시티프라디움 에듀하임 임의공급 입주자모집공고",
@@ -274,7 +266,7 @@
     "date": "2026-09-07",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQblVWU29teUIxSlA5dDhKN2xrRmhyaEZjM0J5MmhQSTl4QlpBR2R6dnZHTFQ2Qm1kRW5kVEJCa2ljOVBVZkpYUm5qanFXbGRnWDJjMEFHQUVOYXdi?oc=5",
     "source_url": "https://news.seoul.go.kr",
-    "text": "(일정변경)(#광명)'광명 시티프라디움 에듀하임' 서울시 장애인 특별공급 기관추천 일정 1차 변경 안내  (일정변경)(#광명)'광명 시티프라디움 에듀하임' 서울시 장애인 특별공급 기관추천 일정 1차 변경 안내    분야별 정보 "
+    "text": "(일정변경)(#광명)'광명 시티프라디움 에듀하임' 서울시 장애인 특별공급 기관추천 일정 1차 변경 안내  (일정변경)(#광명)'광명 시티프라디움 에듀하임' 서울시 장애인 특별공급 기관추천 일정 1차 변경 안내    분야별정보 "
    },
    {
     "title": "(공공분양) '부천대장 하우스토리 디센트' 장애인 기관추천 특별공급 신청 접수 알림",
@@ -293,28 +285,12 @@
     "text": "인천광역시 당하동 행정복지센터  인천광역시 당하동 행정복지센터    인천광역시 검단구청 "
    },
    {
-    "title": "인천광역시 마전동 행정복지센터",
-    "source": "geomdan.go.kr",
-    "date": "2026-09-03",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVkVBc2lONG55enYtdExZVmZCTkdQcThYTjhvbU9Jbjk4WlZMTGRweGNnRHZuX1h2LUY0Q0poVENzcU42UFl0RW5FU1hUT0paaUFJcFUwdEw2WGtkQkpySkVnMW5GVU9GRE1pZXRSeU94LWVjR2dacXZ2MkFTZTBrLWxRLXpUVlh5NjI5N2hQSEVZNXV3TVV4Z3p3?oc=5",
-    "source_url": "https://www.geomdan.go.kr",
-    "text": "인천광역시 마전동 행정복지센터  인천광역시 마전동 행정복지센터    인천광역시 검단구청 "
-   },
-   {
     "title": "동행정복지센터공지",
     "source": "goyang.go.kr",
     "date": "2026-09-02",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeVdmMlZ0Yi00S1V4bnVFRFVmWEZYdkVRTUN1WVE1eE5kVW8xY18zNmg5by1jSG5JYklQQkllbWlQTHBkaVZUUm51eWJtOW9GYl8wUUtYVFRnWWZPNlo4TG9CN1poMEQxS09LWU1ZWmpZaWcyMzBUbHZHOF9rMVl2bFBpRGxpcGlIUmVVMUFfV1psMlk2VGNRYldFRlBrTzJYZndTOFVhcXRQSGctREk4cUZkeDJKRXZQZ2Yw?oc=5",
     "source_url": "https://www.goyang.go.kr",
     "text": "동행정복지센터공지  동행정복지센터공지    고양특례시청 "
-   },
-   {
-    "title": "인천광역시 검단구 아라1동 행정복지센터",
-    "source": "geomdan.go.kr",
-    "date": "2026-09-02",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLU9QSkVSMjBDTHo3VnY3S1E5bTNEYWFIRWgzekx6eGFibm9RMWVuLWVidXJDd2hqWFZnWUtQamptTl9YOWxyMlpIMjZQSjhwMnhDd1dfeXhmaVdiZ1QzT0k4SDJlS2NYLURZVXl1bnZEZnpka3luc2NKeHVBQ1RiU09HMmdJSDdPZFpnUG1HaEo1dmcxNHA0eg?oc=5",
-    "source_url": "https://www.geomdan.go.kr",
-    "text": "인천광역시 검단구 아라1동 행정복지센터  인천광역시 검단구 아라1동 행정복지센터    인천광역시 검단구청 "
    },
    {
     "title": "(새소식2026-86)(#광명)’광명 시티프라디움 에듀하임’ 서울시 장애인 특별공급 기관추천 안내",
@@ -326,45 +302,24 @@
    }
   ]
  },
- "용인 양지 서희스타힐스 하이뷰 (조합원 취소분)": {
-  "fetched_at": "2026-12-10T01:31:21+09:00",
-  "articles": [
-   {
-    "title": "병점구청 > 행정복지센터 > 반월동 > 새소식",
-    "source": "hscity.go.kr",
-    "date": "2026-07-21",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSWxKWDl3bTFSWlJkWFVUb2FfR2ZUR1k0ZVdjTmlUb3RRRWRtUmJBX1JMV3ZJMm9ocFpxc3NLQ1dpMHpua2NOaTJDR3R6ZzRfaERoc2xtX09oV1RDUVV5XzlPcHluWVB3STA0a3A1Z0ZsTVFmUnp1d29feTk1SnpSd3BpZU1NcFZVVC1LSHlYc1lOc2t6bC1FZXhPNTVzeXYtY3owNnJ6SmQ0aG9ab3VrdHhFa1ZnS25vQlNmdU9UV0EzVElXSlE?oc=5",
-    "source_url": "https://www.hscity.go.kr",
-    "text": "병점구청 > 행정복지센터 > 반월동 > 새소식  병점구청 > 행정복지센터 > 반월동 > 새소식    화성시청 "
-   },
-   {
-    "title": "게시판 관리",
-    "source": "hscity.go.kr",
-    "date": "2026-07-16",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDB1MXJ0aWhldDF0emRPU3VKbjJFSF9IUExzLXNPUWF4RnZPWnRMdmJzWEFxTzRyMGJCN1JDNnpXcTgwSDZkWWdMVU1aRHNKb3NLZ0kwWnM5QVVFMUZLUEtOQUZEVXJuc1V1QVF3TUVOOVNuaE5nRkxXdW43SWVSRzc1WEVtMHhZQm9TMENnaHZrV18zei1TM25WRVBpcnI1TDlj?oc=5",
-    "source_url": "https://www.hscity.go.kr",
-    "text": "게시판 관리  게시판 관리    화성시청 "
-   }
-  ]
- },
  "시흥하중지구 A1블록 신혼희망타운(공공분양) 추가입주자모집공고": {
-  "fetched_at": "2026-12-10T18:32:55+09:00",
+  "fetched_at": "2026-12-11T16:37:37+09:00",
   "articles": []
  },
  "안산신길2지구 B-1블록 공공분양주택(본청약)": {
-  "fetched_at": "2026-12-10T01:31:05+09:00",
+  "fetched_at": "2026-12-11T16:37:40+09:00",
   "articles": []
  },
  "광교 자연앤 센트레빌(A17BL) 공공분양주택": {
-  "fetched_at": "2026-12-10T01:31:06+09:00",
+  "fetched_at": "2026-12-11T16:37:41+09:00",
   "articles": []
  },
  "광교 자연앤 센트레빌(A17BL) 지분적립형 분양주택": {
-  "fetched_at": "2026-12-10T01:31:06+09:00",
+  "fetched_at": "2026-12-11T16:37:42+09:00",
   "articles": []
  },
  "평택 고덕 우미 린 더 프리미어": {
-  "fetched_at": "2026-12-10T01:31:07+09:00",
+  "fetched_at": "2026-12-11T16:37:43+09:00",
   "articles": [
    {
     "title": "새소식 목록",
@@ -415,25 +370,25 @@
     "text": "디딤씨앗통장 가입 안내  디딤씨앗통장 가입 안내    남동구청 "
    },
    {
-    "title": "병점구청 > 행정복지센터 > 병점1동 > 새소식",
-    "source": "hscity.go.kr",
-    "date": "2026-10-08",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQ3ZkaHl4azVFVllGbUFPV0s4WDc5S1lwZFRDM3g5TGVURDh5ZzgxUWxYUkE0TkNPUzVyQ2VpZHh0ZHN2Z0dLeXBITnR0aDR3TzlfcUhXWUxJSXE4ZXJOZjhMOGJUbldRa05kdzVYVzR6X3VGd3BlbjljMF92N0d2UmhnUXZyMlJ0OTFGd085YXpEQzd4NlZpNG1SUFVzOUNHOFZJdzkzTkU3MFZlQjNIcWU1VndiNVUwbHB1X1JyVUtkbWtJVUxjZGo3Qjd3cFBwZVZfYXNyLUxud1lxSEZDSkRENHVqLXhqWXEtZEhn?oc=5",
-    "source_url": "https://www.hscity.go.kr",
-    "text": "병점구청 > 행정복지센터 > 병점1동 > 새소식  병점구청 > 행정복지센터 > 병점1동 > 새소식    화성시청 "
-   },
-   {
     "title": "월피동 | 우리동 소식",
     "source": "ansan.go.kr",
     "date": "2026-10-07",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWHlqSDg4b3d4MjZoV3h3cWlXdmdlRXgwc3V6YkExQzUxVnNRWTFCZ2k1LTQzRlJxOWh3RWZteTdIc2dXMWQ3OVpYU1Zra0N1YnlnWXZVVC1VOUo0SWhRMF9BaFJYSkJvYnBtYkdEaFJMWldPbTB4alJ3eFlFX1RmNjVCYl9iOXpYdFI1RFV6cDNHZHhCclRwQkRR?oc=5",
     "source_url": "https://www.ansan.go.kr",
     "text": "월피동 | 우리동 소식  월피동 | 우리동 소식    안산시청 "
+   },
+   {
+    "title": "주택특별공급",
+    "source": "mss.go.kr",
+    "date": "2026-09-28",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mVzRtSVdOSzdMa0VCTUVUVjg5amQ1S0hFNkthSDc0N241MDdiOUkyQzNTRkN6eDhldC1YWDBqYk1HSndnS05JbGlwejlBV1RkZnVCbzV1akZwZDd5S2NObTBTNENNeEFIMWxzS3BEZnUtZklfc2F0bmh2WC0zb1k?oc=5",
+    "source_url": "https://www.mss.go.kr",
+    "text": "주택특별공급  주택특별공급    중소벤처기업부 "
    }
   ]
  },
  "구리갈매역세권 B-1블록 신안인스빌 디센트": {
-  "fetched_at": "2026-12-10T01:31:08+09:00",
+  "fetched_at": "2026-12-11T16:37:43+09:00",
   "articles": [
    {
     "title": "우리동 소식 목록 - 호현동 - 만안구청",
@@ -452,14 +407,6 @@
     "text": "(추천명단)(#구리)'구리갈매역세권 B-1블록 신안인스빌 디센트' 서울시 장애인 특별공급 기관추천 명단  (추천명단)(#구리)'구리갈매역세권 B-1블록 신안인스빌 디센트' 서울시 장애인 특별공급 기관추천 명단    분야별 정보 "
    },
    {
-    "title": "인천광역시 검단동 행정복지센터",
-    "source": "geomdan.go.kr",
-    "date": "2026-10-21",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb2lRc1VndDlyM21xZjJnNWRqa0lXMFlFcXcydVU0UzBOa191S042b3BHcHo2WXJKWnBaMlBsYzJOU1BLOVNObjlJMlVKRy1CUnNYRWNDVzRTc0hHWnVSNU5zNEROV2d0cjA5aTZWZFJKMEh0a1RVeDZXOHE5d0FFczJqdllYVlMwZDllWEtBX2pLaTcxdGN1b0RBYw?oc=5",
-    "source_url": "https://www.geomdan.go.kr",
-    "text": "인천광역시 검단동 행정복지센터  인천광역시 검단동 행정복지센터    인천광역시 검단구청 "
-   },
-   {
     "title": "인천광역시 오류왕길동 행정복지센터",
     "source": "geomdan.go.kr",
     "date": "2026-10-20",
@@ -476,14 +423,6 @@
     "text": "(민간분양) '엘리프 시흥 더 프라임' 장애인 기관추천 특별공급 신청 접수 알림  (민간분양) '엘리프 시흥 더 프라임' 장애인 기관추천 특별공급 신청 접수 알림    인천광역시 "
    },
    {
-    "title": "인천광역시 오류왕길동 행정복지센터",
-    "source": "geomdan.go.kr",
-    "date": "2026-10-15",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNzhDVk93TUtJOHdibGdudjdsU0JnODlIWDFvSlQ2cFVrSWZOd01zOFhmSHBMWjRsYnNEc0pNUmY0SXMzUkdHNmRIMEtaQy1FdWM2c1ExTzczdFB2VkJQSE5PZDRoMFhpVkI3dnBCOGtHRXJtTkw5YlB3LXBpZEtMSjRZdWJPNXEya2t3MUVrbTFRZ01YUUhuYWFpQ0dNMlRB?oc=5",
-    "source_url": "https://www.geomdan.go.kr",
-    "text": "인천광역시 오류왕길동 행정복지센터  인천광역시 오류왕길동 행정복지센터    인천광역시 검단구청 "
-   },
-   {
     "title": "구리「구리갈매역세권 B-1블록 신안인스빌 디센트」장애인 특별공급 안내",
     "source": "yt.suwon.go.kr",
     "date": "2026-10-13",
@@ -498,20 +437,28 @@
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcEc5c05xNDZ0RW1NTHplQ0I0X3NpV0dVR28xZ01ydW5LYVhUY0tMQXMtbldyZEVuVDVGT0FBcEZIOTdLdzdBYThWVjdraFdCVEc3TENSemtzd3VwRFpSSzZ4YXM4TkFWaTJ2cVlEU0hCcnpReTVYdW5BUF9qd18zTGdnNzFJVmhaR0tqSzhRSXcza2VQQVJBTVotVG9LMnpnN1JR?oc=5",
     "source_url": "https://www.hscity.go.kr",
     "text": "게시판 관리  게시판 관리    화성시청 "
+   },
+   {
+    "title": "「2026 수원시 청소년 대축제」개최 안내",
+    "source": "suwon.go.kr",
+    "date": "2026-10-08",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWUlnZGJ5QV9nckhlUDNLbGswMjRUOU84cHFOR2RmU29ybU00bWQ0NlJVQXMwMHlHbC1DN2NXRWhMNExfYVo0aDZLS2NxemRIUFZyMExDMXRxbXYtWkdNZ01Vekx0SHpNQkt6ZkVJV0dMaWJGV2tESDVnMFFlR1lVMEJOcjJZX0R4Q05J?oc=5",
+    "source_url": "https://www.suwon.go.kr",
+    "text": "「2026 수원시 청소년 대축제」개최 안내  「2026 수원시 청소년 대축제」개최 안내    수원특례시청 "
+   },
+   {
+    "title": "(새소식2026-105)(#구리)'구리갈매역세권 B-1블록 신안인스빌 디센트' 서울시 장애인 특별공급 기관추천 안내",
+    "source": "서울시",
+    "date": "2026-10-07",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiMnIzSHV0VDZLMzJmNE9hM1VpWWNNNWdmZVlHQXhkRUVzZWU4N3pYZXpKM04tNlUxWV9JSkFEZ3RNQ3p1dDBCVWg5d1lrbGE1eTVtM3lydXBNTTBq?oc=5",
+    "source_url": "https://news.seoul.go.kr",
+    "text": "(새소식2026-105)(#구리)'구리갈매역세권 B-1블록 신안인스빌 디센트' 서울시 장애인 특별공급 기관추천 안내  (새소식2026-105)(#구리)'구리갈매역세권 B-1블록 신안인스빌 디센트' 서울시 장애인 특별공급 기관추천 안내    분야별정보 "
    }
   ]
  },
  "중앙하이츠 구성 플랫폼시티": {
-  "fetched_at": "2026-12-10T01:31:09+09:00",
+  "fetched_at": "2026-12-11T16:37:44+09:00",
   "articles": [
-   {
-    "title": "우리동 소식 목록 - 인덕원동 - 동안구청",
-    "source": "anyang.go.kr",
-    "date": "2026-12-07",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdTNuQTByM1FPcWI2OVZFTmE1YnAyR3JyRHNTQXVTejVKN2FrWWNRMkJsaG1TbWdmUzZ3NTY4UFMzRHcyRlRGYjlUd0VHV2RTRUt2SDZXWWFSWHNIcFlIcTlfWGV0UmZEMGZkTWhTNHRjQlpUYWZFc1lBQTJDdGdFTXBWdl9SNTdQYk5GTmYyeXpkVVF5UGdmWEZlU1lhdEo0RlZHdlNMZ29xUXpOellBMlFTY1lNQTVrakdmc1N6ZFhzdHRncGVEa3lCOFNVS3lvNEE?oc=5",
-    "source_url": "https://www.anyang.go.kr",
-    "text": "우리동 소식 목록 - 인덕원동 - 동안구청  우리동 소식 목록 - 인덕원동 - 동안구청    안양시청 "
-   },
    {
     "title": "동소식 모아보기",
     "source": "anyang.go.kr",
@@ -545,14 +492,6 @@
     "text": "「중앙하이츠 구성 플랫폼시티」 기관추천 특별공급 안내문  「중앙하이츠 구성 플랫폼시티」 기관추천 특별공급 안내문    안양시청 "
    },
    {
-    "title": "우리동 소식",
-    "source": "giheunggu.go.kr",
-    "date": "2026-10-08",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnVUVS1GWUVnSzFWeDNOUVNsRXJxaWNCbnVzMkNNZVNSMEV4T3ZIbFlKS1VaWjZHSlJXdFlLbVplcUNXempyNTlrS09qWkN0Q3pyeHFVdzBxZnotZU53QVBVSmJINTV5NVMzVDEwM3dXajM4ODlMbThYakdhQ2FfMjE0VXZaa3JtQ3lnVGQtRnZWT296YlE?oc=5",
-    "source_url": "https://www.giheunggu.go.kr",
-    "text": "우리동 소식  우리동 소식    기흥구청 "
-   },
-   {
     "title": "게시판 관리",
     "source": "hscity.go.kr",
     "date": "2026-10-04",
@@ -571,7 +510,7 @@
   ]
  },
  "엘리프 시흥 더프라임": {
-  "fetched_at": "2026-12-10T01:31:10+09:00",
+  "fetched_at": "2026-12-11T16:37:45+09:00",
   "articles": [
    {
     "title": "새소식 목록",
@@ -606,14 +545,6 @@
     "text": "주택특별공급  주택특별공급    중소벤처기업부 "
    },
    {
-    "title": "인천광역시 검단동 행정복지센터",
-    "source": "geomdan.go.kr",
-    "date": "2026-10-21",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM213Sk9NaFBDQ2E2dFBVNFNMSlNJMUtIQXRNWjBGLXg2T0VVSV9LejB0ODhHRDdKc21GWklYb2NsZXgyeU8zQ09hbHdJR3BTblhmRXBnZVA4TlMzRjJmS3V6NHAwczVTLUpReDgwdUhJRktvR29tSnhybnlXOWp3WThmcE1DbmNmY3hiT1lkeWRPR1huYnYwTmZBVQ?oc=5",
-    "source_url": "https://www.geomdan.go.kr",
-    "text": "인천광역시 검단동 행정복지센터  인천광역시 검단동 행정복지센터    인천광역시 검단구청 "
-   },
-   {
     "title": "(민간분양) '엘리프 시흥 더 프라임' 장애인 기관추천 특별공급 신청 접수 알림",
     "source": "incheon.go.kr",
     "date": "2026-10-16",
@@ -622,34 +553,34 @@
     "text": "(민간분양) '엘리프 시흥 더 프라임' 장애인 기관추천 특별공급 신청 접수 알림  (민간분양) '엘리프 시흥 더 프라임' 장애인 기관추천 특별공급 신청 접수 알림    인천광역시 "
    },
    {
-    "title": "인천광역시 오류왕길동 행정복지센터",
+    "title": "인천광역시 원당동 행정복지센터",
     "source": "geomdan.go.kr",
     "date": "2026-10-15",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWk5Oa0NlMi1pTUlzd2lVVXdyclp5ZGpiLUhiYks5N25ERkpEYlBwVWhaWjEyUGlBVTc3RmJXeV96Vi1ra1VCMTdoNWFUemVSaHVYV29PWDlNSEExbWVEM2NnMV9MbHdRZC1ZMlBibnJuSzdwd0tRWGFLZFJVR2NiN3VwVTJNeGloakNMbnhhZmVzV29OUG81TWpXTkNOUUd2?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWNwM244cXJVVXJUaW12alhhcFlnOGRSNzVWZnloTDVyaFlNRDE4Zmk3YVVHcEF3RWluTXpOMjVxTTZieTNJdVZXSnNYWjQtYkc4bVdFS3BCWUdSZWY4ckJ0STJjcDJfY1lIc2NtR2xoejRHQTktME96THc2Z0lzWGEtdExsR0RMQjNPR3RTc0J4UQ?oc=5",
     "source_url": "https://www.geomdan.go.kr",
-    "text": "인천광역시 오류왕길동 행정복지센터  인천광역시 오류왕길동 행정복지센터    인천광역시 검단구청 "
+    "text": "인천광역시 원당동 행정복지센터  인천광역시 원당동 행정복지센터    검단구청 "
+   },
+   {
+    "title": "인천광역시 당하동 행정복지센터",
+    "source": "geomdan.go.kr",
+    "date": "2026-10-15",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUzh4cVAxeWcwVFFVMEJUMnRnYzhhNThYc1JoY1BFVHhRbkJ3dk1vQUpWMEFfbVdFa2VqSUJRTUpyRzlzeldSaWlnY1R2LWgzckhOdW1jd0k3elA1cHUxTW9SaHdWUFEwMG93UnQtb3N4TV9ScE8tNGZsSW1sODVGZUoxQzZ0QURrT0RnTDdMeHk?oc=5",
+    "source_url": "https://www.geomdan.go.kr",
+    "text": "인천광역시 당하동 행정복지센터  인천광역시 당하동 행정복지센터    인천광역시 검단구청 "
    },
    {
     "title": "인천광역시 검단동 행정복지센터",
     "source": "geomdan.go.kr",
     "date": "2026-10-15",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPajk5alBBZTMzV0o5c3lScllHVE5nVC1STGliWG1kZUdpZGM4WDZuMGxnM3J4S05FRngwUC1FSHlhU2dpaTNDMEZiX2FMbVJnX281TVJ1U1lJNlRCaks1ZllvLWE5bDN6YVhucFJoanRjV1VHT0JRdllGT2lhdXN1TldkZUhLYlZpQ0tsYzRhX0dlZw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVDVwMlZCenR0dUdRNzZmYnhvS1dsMFc5UG05U254VjlLN00tUzF0UUFnUDkzODBack0yeEtfcEtMbU5VUzlhUm1HY2RUcTlUNl9PVGM1d1NrN2x2NDA0SFhEanpWMGNXUkh6Z1k0Ql81Sk96ZERwSDIyU3k5TE45akVfeVlDWlp4QnRPeE5PQlk1eGRGMTMyZ2Q2cw?oc=5",
     "source_url": "https://www.geomdan.go.kr",
     "text": "인천광역시 검단동 행정복지센터  인천광역시 검단동 행정복지센터    인천광역시 검단구청 "
    }
   ]
  },
  "한화포레나 지제역": {
-  "fetched_at": "2026-12-10T01:31:11+09:00",
+  "fetched_at": "2026-12-11T16:37:46+09:00",
   "articles": [
-   {
-    "title": "우리동 소식 목록 - 범계동 - 동안구청",
-    "source": "anyang.go.kr",
-    "date": "2026-12-06",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbDdnYURGWnh6djctcW1CWm5xTHJwZ0NBYllRZTZGYWZaV0c5TW9Wb1pxWTNycGlpWTNFYUF1S1lXUVlzT3laMk9KRmdyMTZ2MUlEbHh2VUdRM3VZYlkyMzVKaHA5ME00Y2lKRFlSZ1BwZEthMHFldTdkbkVPY0xTZE9Uc3dOSEFFQURTeW8zQ3dSWmdkbW9YY3A1M2ZpOWZiY1pMWHV6c2J6MFJ4a0hkWTc5S0MtOHZiSl9qYkZKX240WEg5aGh6dnZmdVU0NFR1QjRDSEtVLWt0UEwyZDNyTmdYUWo?oc=5",
-    "source_url": "https://www.anyang.go.kr",
-    "text": "우리동 소식 목록 - 범계동 - 동안구청  우리동 소식 목록 - 범계동 - 동안구청    안양시청 "
-   },
    {
     "title": "(추천명단)(#평택)’한화포레나 지제역’ 서울시 장애인 특별공급 기관추천 명단",
     "source": "서울시",
@@ -686,14 +617,6 @@
     "title": "게시판 관리",
     "source": "hscity.go.kr",
     "date": "2026-09-30",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMnJwSDNSWUV0WkJ2eWNWNUFDUzdRN010Qk1jWjdqaVpWVmgxRUluZnB4M3BSdTlucWIzcHotX3FuWTd6RzlSZjl0eUctVnhmSDdjeU5JUXJCYmlfcEY1VHdnS3BSS1o0WEVRYjNVMGJ1Zmk2OVRCX3lLM0x4cnhMVTBsWkQtaEQtUlZBcGRBbmNEbzFrcFhHaU5HZnV5M1haWlVr?oc=5",
-    "source_url": "https://www.hscity.go.kr",
-    "text": "게시판 관리  게시판 관리    화성시청 "
-   },
-   {
-    "title": "게시판 관리",
-    "source": "hscity.go.kr",
-    "date": "2026-09-30",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU3B5RDVMN2FwQ0NUcDAwYXFxcnZ2d2k0aVFVbkRpRHBaRGhiMVZVMWNnYm9qMHU5VlRFYUlWVlQySURBTXM4cE9RYUl0Wng4YXp4YnZrRVpjYUdsU2tMUzdBeEV0VVNmLWFpWnI2V1ZWeE00bzVLRUJXX2xFVnZMa1hBRGZqTkFUZ3l1SDhUb0hnamk4aHdFSktpQkhud3JTM1pBbzRMUQ?oc=5",
     "source_url": "https://www.hscity.go.kr",
     "text": "게시판 관리  게시판 관리    화성시청 "
@@ -702,27 +625,35 @@
     "title": "새소식",
     "source": "anyang.go.kr",
     "date": "2026-09-29",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVTZrdm5QbFRLLU5OcFFPVnhRRmdOWDJuYXFYSTAtOEFZV2dqLXJFMGpjVS1ZcVJ3bEY1MUJ4dHJOY1lqYVZ3WGtqdEVkOGZyd2xOelNvUm8yNHBjYXdlTm9xZkZuOVhkSmVCcjkwZm52NkFXY2F4N3ZuTjEtZjd3dUR3Wnppdw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeE8yWUVwdEJsVlhDZlR3dnR6cExKV0ZhS3JLYTY5T2ZDdkFuSWhVNXRTWklCTkJkbWxtTXdRd0lBY09wVnZpTFhZdW1fVk1KNFBsejVjSENjbk9TLWpDOWN3ZjVhLVJzYjZoM1hyTkctYlVXOGhoMkcxQzJ5Z1A3N21yd1RBUDV5MFRKUXFVcEtEVUlxTzd3LWVoRkZ4djRTU1hSQWNERDIwaUcwWURJbF9CM0VmdWVQb09MaHcxUGExTjVmY2JKUDlhWjU?oc=5",
     "source_url": "https://www.anyang.go.kr",
     "text": "새소식  새소식    안양시청 "
+   },
+   {
+    "title": "(새소식2026-94)(#평택)’한화포레나 지제역’ 서울시 장애인 특별공급 기관추천 안내",
+    "source": "서울시",
+    "date": "2026-09-23",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11MGhjS3pxRzFHYjQzYnlhZ0xESl9aVktmY2gtRllBMTEwQURmbTQxQXBZSUJ2OVBhc1ktZGJMQndlWGhnNDZLbEhTbHFYbEo3NHZHdVcyWnJFNFZW?oc=5",
+    "source_url": "https://news.seoul.go.kr",
+    "text": "(새소식2026-94)(#평택)’한화포레나 지제역’ 서울시 장애인 특별공급 기관추천 안내  (새소식2026-94)(#평택)’한화포레나 지제역’ 서울시 장애인 특별공급 기관추천 안내    분야별정보 "
+   },
+   {
+    "title": "게시물",
+    "source": "search.yeonsu.go.kr",
+    "date": "2023-06-07",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jcDhYOXk1RTFUX3R0LUpVT2duMmxaSjA1NW9obmQ3dl9RNzNSblhjXzN5WHdieUoxR291UGltYy1EcHdpVFcyYXdRQmpkbFVHT2lvZmFzTQ?oc=5",
+    "source_url": "https://search.yeonsu.go.kr",
+    "text": "게시물  게시물    연수구청 "
    }
   ]
  },
  "남양주왕숙 A-2블록 신혼희망타운(공공분양) 잔여세대 추가입주자모집공고": {
-  "fetched_at": "2026-12-10T18:32:57+09:00",
+  "fetched_at": "2026-12-11T16:37:47+09:00",
   "articles": []
  },
  "안산신길2 A-6블록 신혼희망타운(공공분양)(본청약)": {
-  "fetched_at": "2026-12-10T01:31:16+09:00",
+  "fetched_at": "2026-12-11T16:37:51+09:00",
   "articles": [
-   {
-    "title": "마이홈이란?",
-    "source": "마이홈(국토부)",
-    "date": "2026-12-02",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLTU2UF9hTTFkRzdpU290dUg4SEhQNG54b3RYVDNRb1R3TEZEeHRqaUhXaTNhbWQ1V21QWUFweEhIam1idGZsdTdub3ZKLUxicVhra211SzRqSHlRTUR0ckR2UmVSd3l6Zk1PSWt5VmFvbG9NQ3I3ZjdId3Y2cTR6Qm14T1ZVMUp3ZzNn?oc=5",
-    "source_url": "https://www.myhome.go.kr",
-    "text": "마이홈이란?  마이홈이란?    마이홈포털 "
-   },
    {
     "title": "",
     "source": "LH",
@@ -770,15 +701,23 @@
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU0RINEswajJIc0pkSDNKOU9WWkZWZGFPcmVmR0dYNUtlZ3RvVy1xc0ZGRmhsY2RlUE9WMUpzWTRkZW9BeU9WLWpSNVUzWVJvdFVvX2FGcERDOXdTd0JLTUpWeGhWTWRzRWVqdHNvNGVzLUpLdHIyQ2hHUHdFME1rNGw2SmtOZDlIbWxERzFmTWd5NF8yX05LUmU2cHh4SFNlUTJYb2p3SmM1NXlZZnVuXy0wU09LSnZIQUVYd1E1S1JYVnowaTBEcEQxT20wcEE?oc=5",
     "source_url": "https://apply.lh.or.kr",
     "text": "공고문  공고문    LH청약플러스 "
+   },
+   {
+    "title": "당첨/낙찰자 명단",
+    "source": "LH",
+    "date": "2023-09-22",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbUotbDZGYkRxVGdJNUdmZWdYQ2pxUy1RYnFvRFpPR2ZPVjFjS2phT21hWDJ2dk0wV3dybGd5RnZZOWhyVDYxVTJPeW1adlAwRV83bE9XY0dlZENmdFJWY1F1UFFNQWRlR3FwTzY2d1E5S3hoZFBUWlB5LTZzMHJSS1R2MWZTNjBmMGVyZHowMHpjbHJsT2ktc0NWTm9xZVk?oc=5",
+    "source_url": "https://apply.lh.or.kr",
+    "text": "당첨/낙찰자 명단  당첨/낙찰자 명단    LH청약플러스 "
    }
   ]
  },
  "시흥 거모 아테라(시흥거모 A-6BL) 신혼희망타운(공공분양)(본청약)": {
-  "fetched_at": "2026-12-10T01:31:13+09:00",
+  "fetched_at": "2026-12-11T16:37:48+09:00",
   "articles": []
  },
  "제일풍경채 광주 포에듀": {
-  "fetched_at": "2026-12-10T01:31:14+09:00",
+  "fetched_at": "2026-12-11T16:37:49+09:00",
   "articles": [
    {
     "title": "새소식 목록",
@@ -797,14 +736,6 @@
     "text": "우리동 소식 목록 - 달안동 - 동안구청  우리동 소식 목록 - 달안동 - 동안구청    안양시청 "
    },
    {
-    "title": "우리동 소식 목록 - 평안동 - 동안구청",
-    "source": "anyang.go.kr",
-    "date": "2026-12-07",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVk4tWVY3dXZHRXJtM2ZZOWVsdUVZakduVEJRR2k4QzdVYlQ5MXI0N0xqd3J6VkZrSHVFN0IxLUZVUnpETFpDZ09xMlVHZG5IVi1LeUNVcWJ5VVVHMkdDOWJYRUN1amdmdzRuc3lwam5zOWRZbjkza3k4bmhTQ0pEeTFnWTl4dk5aMDB1bzdwNmFzbUhnZU1xY0VtcTFVRC03ZTlBdUhxb1FFMnNieWtJTDY5NmJjSS11WlM3UWg2WkpwX3pzYjFadEd0SVc4OVpubWc?oc=5",
-    "source_url": "https://www.anyang.go.kr",
-    "text": "우리동 소식 목록 - 평안동 - 동안구청  우리동 소식 목록 - 평안동 - 동안구청    안양시청 "
-   },
-   {
     "title": "우리동 소식 목록 - 부림동 - 동안구청",
     "source": "anyang.go.kr",
     "date": "2026-12-07",
@@ -821,18 +752,10 @@
     "text": "동소식 모아보기  동소식 모아보기    안양시청 "
    },
    {
-    "title": "우리동 소식 목록 - 호계2동 - 동안구청",
-    "source": "anyang.go.kr",
-    "date": "2026-12-02",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZlNlVGYzWUlldERIQVUyVGJIb0xvS25vMkFPQkFRXzZGbHFrbUlWTlRSaVREcmhEbXAzbWtHZTNmd2xndDRqVklIYU0zN1duRGItcU81eGJPd05CNl9NYzVEdEpSYXAxV2pCUV9JQU9Dc1A3S2dla0VvRG90NEYzZUxxU01zLTR6SXFiZzJTakR6dnZMWS1KWDNuNGNwYTF0RkV1OTJoWXhWOGRDVGZsTVpEbGpnaDA1S3MzRTVUeGNQN0RGN2h2LS15RjBiblFYcmc?oc=5",
-    "source_url": "https://www.anyang.go.kr",
-    "text": "우리동 소식 목록 - 호계2동 - 동안구청  우리동 소식 목록 - 호계2동 - 동안구청    안양시청 "
-   },
-   {
     "title": "동행정복지센터공지",
     "source": "goyang.go.kr",
-    "date": "2026-11-03",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWS1JTTBwMFpQRi1GZTVSUVhVZjhrMUJkV0lyUVRfWlVDSlFQYjFhZW90UTBjbzFhUmVfX01ZWVlYX2k5X1dQZ2NFUGd6QXBvY2FyR3BkbXhadDAtX0ZTMmhZODhlMFN5YnM4VVBsWmpocG42RnhMSXc5NmhrSEpWQ0M0Wm9OU3dyZmx3ZVNpQWdKdEJRWUlRSjhsSXg3YWluYmM0VUFiNDNlU3hwSlJIQ1pvcXVlZUJzSjBn?oc=5",
+    "date": "2026-10-31",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGxFbEkzX2tyS1J0QkFfNXhpNmlwZEZTTE9NWTlaOXptU0t3NE94N0dHdGZ0UnhPakRLVzN4dlBCcUNiUnp3NEVYSEsxd0RlWmRzZkNlTmktbVdJVXBHR1FWMkhrbV9HeUs1V05BVHpRc3dILTd1X1hYYUgyM1M4SjFXaDNZdThJWnprWFUzNVZtRTJjNWZFTlhzRlUtemFRS1g2RTJsU2JfSXl0V29RSWtoWUxpby1CZWk0X0V3?oc=5",
     "source_url": "https://www.goyang.go.kr",
     "text": "동행정복지센터공지  동행정복지센터공지    고양시청 "
    },
@@ -843,11 +766,27 @@
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUUlrNEJCODkyY2lGRnFPcko5SjJ4dzA2ZC1NNU5FVjRDdnRMNXhDRjVKNEtDeUlGWE12UDdiZ2xueTllQTZsUGh5S3IwZlkxWHV5N19pUlMzaEZRNWFkSFpFTXpRcWtJV1QxX3VDNHAxN1hhYU56UF91MXdBSDhvOVJYeEI3dFI3V0VWcE1TbUpvZw?oc=5",
     "source_url": "https://www.geomdan.go.kr",
     "text": "인천광역시 검단동 행정복지센터  인천광역시 검단동 행정복지센터    인천광역시 검단구청 "
+   },
+   {
+    "title": "인천광역시 원당동 행정복지센터",
+    "source": "geomdan.go.kr",
+    "date": "2026-10-27",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWV9rakRsbnZSUmNKMThVb0lmZC1QdjN0QmptMEhDWHpEVUhEOEFVZVFNUUtSRWU4Q25PUW5QejZnZkdtaVAxME9YMXZDYTlPUk4zd2pCNmZPRExMVWVVQ21yNk9SRzRHNUNJTjNoX1UzRnQwVGxxTlhyQ29UVGJObGpWOTJkbVVo?oc=5",
+    "source_url": "https://www.geomdan.go.kr",
+    "text": "인천광역시 원당동 행정복지센터  인천광역시 원당동 행정복지센터    인천광역시 검단구청 "
+   },
+   {
+    "title": "검단구 구정소식지 명칭 선정 발표",
+    "source": "geomdan.go.kr",
+    "date": "2026-10-27",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CdHV5S1IwOGtJdS0xcjhBRHYwbE1RX185WW1QdTdOQUptUzFDNVo1emJITXBXSXlHQ0hRdEV4di1ES1UwOHJNbVZ4NXk0UFhVNUpGTXY4enpWVy1MbFVuT21IQUtEaUdyRkdyUTF1RW1TOHhPcFFxSXRJZlhnZw?oc=5",
+    "source_url": "https://www.geomdan.go.kr",
+    "text": "검단구 구정소식지 명칭 선정 발표  검단구 구정소식지 명칭 선정 발표    인천광역시 검단구청 "
    }
   ]
  },
  "의정부역 펠리스타워 양우내안애": {
-  "fetched_at": "2026-12-10T01:31:15+09:00",
+  "fetched_at": "2026-12-11T16:37:50+09:00",
   "articles": [
    {
     "title": "주택특별공급",
@@ -884,24 +823,8 @@
   ]
  },
  "중화역 라온프라이빗 센트로": {
-  "fetched_at": "2026-12-10T01:31:15+09:00",
+  "fetched_at": "2026-12-11T16:37:50+09:00",
   "articles": [
-   {
-    "title": "‘중화역 라온프라이빗 센트로’ 기관추천 특별공급 관련 안내문(일정 변경)",
-    "source": "mss.go.kr",
-    "date": "2026-12-03",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaTBkNVlYc3ZzTDlPQ3hUejltdVNZLUM2V3B1MWc2bm9OV0paV3UxS3NjYnlxYUVZOWE4U2RMZXk2Um82dXFUU0Y3S3dJSlVHMDhfMzBmU1ZRNm1uN2NvaDZsQVkwaUZ3cGhoUlVOWEs4OGc3aFlkbkZRV1ltbGNfWGtvNGl6TWtyUDlGVGxPVjl5RHJ6QlJYQzhVV2RMUEdXNHQ1VTd2ZWFsUUZWeXFGZnFieXpzaExERHdHdjBOUQ?oc=5",
-    "source_url": "https://www.mss.go.kr",
-    "text": "‘중화역 라온프라이빗 센트로’ 기관추천 특별공급 관련 안내문(일정 변경)  ‘중화역 라온프라이빗 센트로’ 기관추천 특별공급 관련 안내문(일정 변경)    중소벤처기업부 "
-   },
-   {
-    "title": "중화역 라온프라이빗 센트로 입주자모집공고",
-    "source": "청약홈",
-    "date": "2026-11-16",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaTNNSUF1blZjVWowOGJBS0ozSUYtalBQZ1NoRWR3NGxHcWpmY21UYWlNbGZQeFpXYi1JLS14MkRwY1BaYmVoOGVtNy1xalpZMjEyTnk0WEloUDU3d2JVOFFiODZBOFZid3lmMzk3dDFpcTlJZ3ROdVpRNWJTaEtQNDFZaUJBbTBxZFBZbU41ck5YTGd2MHlnam55d216Y1ZRTW1pRHFnNG92dlNuOTV0X09VOGJPZ0g5Sm9lOGtQbUt0OWZkQk15SkxpbmM?oc=5",
-    "source_url": "https://static.applyhome.co.kr",
-    "text": "중화역 라온프라이빗 센트로 입주자모집공고  중화역 라온프라이빗 센트로 입주자모집공고    한국부동산원 주택청약 "
-   },
    {
     "title": "(추천명단)(#중랑구)'중화역 라온프라이빗 센트로' 서울시 장애인 특별공급 기관추천 명단(정정)",
     "source": "서울시",
@@ -944,29 +867,8 @@
    }
   ]
  },
- "평택 고덕 국제신도시 A-55 대광로제비앙 모아엘가(4차)": {
-  "fetched_at": "2026-12-10T01:31:17+09:00",
-  "articles": []
- },
- "이천자이 더 리체": {
-  "fetched_at": "2026-12-10T01:31:18+09:00",
-  "articles": []
- },
- "안양자이 더 포레스트": {
-  "fetched_at": "2026-12-10T01:31:19+09:00",
-  "articles": [
-   {
-    "title": "안양자이 더 포레스트 무순위(사후) 입주자모집공고",
-    "source": "청약홈",
-    "date": "2026-11-11",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTEx0RHlCeHh4YV9neFRISllnaWtvVVhPb094aXRKRWJVZFI4amUyOXVxT0tXM29xTnpxZ3VlUHR3a0NEYjZxcV9aRE05YllCYmlseGwzcWx0RmhsaHlmbFQyb3ZMY1lsakZ4aVZSQWhUWDVQYWk3TUlmSWFpUFRiQTEyTlB5b0RxQWJtSjJTMXpkWlo0TlVfRnpfY3lvRURzVDd0VW5vYWFReTZCZ3AyTDJGV25OVUptRlN4WVFWSnpkMmtxZDl4MF84cEQ?oc=5",
-    "source_url": "https://static.applyhome.co.kr",
-    "text": "안양자이 더 포레스트 무순위(사후) 입주자모집공고  안양자이 더 포레스트 무순위(사후) 입주자모집공고    한국부동산원 주택청약 "
-   }
-  ]
- },
  "아르뮤제자이": {
-  "fetched_at": "2026-12-10T01:31:25+09:00",
+  "fetched_at": "2026-12-11T16:37:56+09:00",
   "articles": [
    {
     "title": "우리동 소식 목록 - 관양동 - 동안구청",
@@ -983,6 +885,14 @@
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS0FyUHQwaHNmbm1SeVFvaV93QU04ODFYbW1ydVZ0Mnd6UW1UdXdySTZUOGZrcDRTdnViVnhrQ2UzXzZzbWZFTi13b0xxMmtKMmJ4RmROMmRtM3BfV1ZrcC1xT0txdFE3d0xjdGIzMGFpT1k5c0Z0NXdRd3JpdU9pMHA1OXdweW8xRVdoUUtKMlZ2LW9pWmdUM3ZqOXdkWTlvV0lGdjJRR2tTRmpvMFZKR1lZYV9wYkNJSWFSbWF2elR2R1hucm5QY3o5S0w?oc=5",
     "source_url": "https://static.applyhome.co.kr",
     "text": "아르뮤제자이 오피스텔 분양광고  아르뮤제자이 오피스텔 분양광고    한국부동산원 주택청약 "
+   },
+   {
+    "title": "아르뮤제자이 입주자모집공고 (정정)",
+    "source": "청약홈",
+    "date": "2026-11-23",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZG42eDF3Y0c3Ykp4SEk3di1QTkdYMVQ2VGRuVWFhTGtCczNua01mTXl5c0toY1dPOFc0ZVBaZTZlUDBEdkFrd1h2dzlUcGcxUGJtOVRGeDVyZmtkTmd2cGNkb2xpUFFEOHRWcUI1MkRKcXhWRmZaRE9JWF80cDkzbzFTLTBkdmFxWlhxaWprTEpELTlIcUtqWllKNWM0eGFMWGU4VGlsSnhIYVQ0SE45TVVEWVMtR2xhcUUtXzBJWHZJN2hRSkxZX2Z1OEU?oc=5",
+    "source_url": "https://static.applyhome.co.kr",
+    "text": "아르뮤제자이 입주자모집공고 (정정)  아르뮤제자이 입주자모집공고 (정정)    한국부동산원 주택청약 "
    },
    {
     "title": "동탄구청 > 행정복지센터 > 동탄7동 > 새소식",
@@ -1003,7 +913,7 @@
   ]
  },
  "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택": {
-  "fetched_at": "2026-12-10T01:31:26+09:00",
+  "fetched_at": "2026-12-11T16:37:56+09:00",
   "articles": [
    {
     "title": "동행정복지센터공지",
@@ -1024,7 +934,7 @@
   ]
  },
  "야목역 서희스타힐스 그랜드힐(조합원 취소분)(2차)": {
-  "fetched_at": "2026-12-10T01:31:20+09:00",
+  "fetched_at": "2026-12-11T16:37:52+09:00",
   "articles": [
    {
     "title": "우리동 소식 목록 - 범계동 - 동안구청",
@@ -1033,19 +943,11 @@
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcmlJTUQ1TWNoSTZCRGdCLTVUSXpUMDJIMF9SRjBiemtObDEyV3VqRkZKQUVRcUFXd3VVRUc4LWt0b2RENGI1Y3BMc1MzeVFmUGtWMzM2TGc0STZfRzY3cTVYbnpVY0lVWnJmbk15SHhmOWRDOVhENm9ETDF2OTdUU2JUY1AtSFVnNkhWazRsY2Vyb1lzYU5ZaDRtOVBxWnhPY3RycHE5TWJlZkU1d0F2WEgybUZnTVFCZUNDX1g3SGVhRlI2MEJGbTRZcXN3Y09oUGhV?oc=5",
     "source_url": "https://www.anyang.go.kr",
     "text": "우리동 소식 목록 - 범계동 - 동안구청  우리동 소식 목록 - 범계동 - 동안구청    안양시청 "
-   },
-   {
-    "title": "임의공급(2차) 입주자모집공고",
-    "source": "청약홈",
-    "date": "2026-11-13",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZHRsQjdCNmNkSFhHWlN3dG1BT05wRV9za3hocXJOSEN0NDZld3ZRQ0xhUjlwVTZMTldmOWtUY1YyWXllQ0hMQjNCWkR2clBYcGdLRUNMWHhGbnhsd2JNZzhxeDl2cDFlZlhqOV9ZSTd6Sm5jcURpNlotWFg5M0pCRmI2M3h5YWdZYzM4WWZXMVVydEw0Y2M0dFpqS2ZGbzYtZXR6SE9WU2VBM2JwVUxYdlktUTJ0ZWNqbE95Q0Z5SXNxZ3dvNzdGT2x1UW8?oc=5",
-    "source_url": "https://static.applyhome.co.kr",
-    "text": "임의공급(2차) 입주자모집공고  임의공급(2차) 입주자모집공고    한국부동산원 주택청약 "
    }
   ]
  },
  "해링턴 플레이스 문래": {
-  "fetched_at": "2026-12-10T01:31:24+09:00",
+  "fetched_at": "2026-12-11T16:37:55+09:00",
   "articles": [
    {
     "title": "주택특별공급 - 알림소식 - 서울지방중소벤처기업청",
@@ -1080,14 +982,6 @@
     "text": "우리동 소식 목록 - 호계1동 - 동안구청  우리동 소식 목록 - 호계1동 - 동안구청    안양시청 "
    },
    {
-    "title": "우리동 소식 목록 - 부림동 - 동안구청",
-    "source": "anyang.go.kr",
-    "date": "2026-12-02",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxON1ExOW5KdmZBSkNHcFlrSkx3eTltb3hYU1Y4MnBueEotVlBpbUxEaWNYVjN4N0IwRmwtaHhVX0dVTW5qWU04NUl0Z0pCMHlWUDM2eURhWU4wT0VJSHlHeTJsdUhQbS16VVQxampWb3E3bU1MbllNRWJzMmFrMjNmMHpOM0hfVFV4R1owblU4Rzg4ZVNPa29mWExuTUxiVTR6ZTdNNDNsMXJYVzJqVC1GcTdzaXlXbENtbERXam84V0c5czJRaUhZekxaT0hDdDk5X0xMcnFfTUVBbGpocl9vLWViNTU?oc=5",
-    "source_url": "https://www.anyang.go.kr",
-    "text": "우리동 소식 목록 - 부림동 - 동안구청  우리동 소식 목록 - 부림동 - 동안구청    안양시청 "
-   },
-   {
     "title": "주택특별공급 - 알림소식 - 서울지방중소벤처기업청",
     "source": "mss.go.kr",
     "date": "2026-11-17",
@@ -1110,11 +1004,19 @@
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWnFhWTUwODRmR01SbG1ieWxjcUxBQV9rbHdYSTA0S3R6RFo1cy1LSXp4NW1zNlZqWklQRFJueHJKNS1XWmpNeGo1dmUxZWhQYXk4dXhIYlhwcTU4Zl9zMUxJNkhiMWdLQXA1M2hxalQxS2t5THlhaVRtb1ZDUktWTUFZTDhBNDhGakhTWEdWdUltbDRwRlVxNWQxMGVOeU9GS3RZRi11Rk5TTHNuM0UyX09yYTllY0VObjFaQg?oc=5",
     "source_url": "https://www.hscity.go.kr",
     "text": "[해링턴 플레이스 문래] 기관추천 특별공급 안내문  [해링턴 플레이스 문래] 기관추천 특별공급 안내문    화성시청 "
+   },
+   {
+    "title": "동소식",
+    "source": "sujigu.go.kr",
+    "date": "2026-11-06",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDOEpTajdYLWNfRV9FYjZldWZacFdWdmJsQS1Qb1UycE5CUkZ1bkRlNldSbUEwdkNEY0IzekM5eEViTmt1NmRTT3VRX09IZnZFcV9yaHNFTTZqMXJiVk55RU1ZNA?oc=5",
+    "source_url": "https://www.sujigu.go.kr",
+    "text": "동소식  동소식    수지구청 "
    }
   ]
  },
  "경희궁 에피트": {
-  "fetched_at": "2026-12-10T18:33:04+09:00",
+  "fetched_at": "2026-12-11T16:38:03+09:00",
   "articles": [
    {
     "title": "(추천명단)(#종로구)’경희궁 에피트’ 서울시 장애인 특별공급 기관추천 명단",
@@ -1183,7 +1085,7 @@
   ]
  },
  "디에이치 신반포에스테라": {
-  "fetched_at": "2026-12-10T01:31:22+09:00",
+  "fetched_at": "2026-12-11T16:37:53+09:00",
   "articles": [
    {
     "title": "디에이치 신반포에스테라 민영주택 임의공급 입주자모집공고",
@@ -1204,7 +1106,7 @@
   ]
  },
  "더샵 분당센트로(7차)": {
-  "fetched_at": "2026-12-10T01:31:23+09:00",
+  "fetched_at": "2026-12-11T16:37:54+09:00",
   "articles": [
    {
     "title": "경기도 건축물 미술작품",
@@ -1241,7 +1143,7 @@
   ]
  },
  "잠실 래미안아이파크": {
-  "fetched_at": "2026-12-10T18:32:59+09:00",
+  "fetched_at": "2026-12-11T16:37:58+09:00",
   "articles": [
    {
     "title": "잠실 래미안아이파크 불법행위재공급 입주자모집공고",
@@ -1266,6 +1168,14 @@
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMzJlamlobDRLVld6c2V2OFhIOGxmV0I1MmQtSVFuaGdMYUdxVi1jX3pmRlJhS1FvZWhVNko4SURBUXQxOTl2VzZmR0wyZzFqejMtdnppVUlISFFybXR0N3daZUNibHdfMDgxVFlWSVlmVGZITFpLQkplVUZmSl8teFJzRDhJQXZ1LXVxcS1ETEd0T0xzMm91ZXJSWHNqQXA4UE9sMGtTS0JkdHc?oc=5",
     "source_url": "https://www.i-sh.co.kr",
     "text": "입주자 모집공고  입주자 모집공고    서울주택도시개발공사 "
+   },
+   {
+    "title": "잠실진주아파트 주택재건축정비사업조합",
+    "source": "서울시",
+    "date": "2026-07-13",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZTc1Tml0YnJ4aVQyMGFMSmZpdjlzbTVCYVlXSEx6R2Fxdjd0RmY1M0tSU3FTRWUtcnU3WE5YMllmb19MUFFnRmI4NGVzOEItdktkZWhMdDJDR0V4WDNpLUlNdkc1bW1JNnFMN2RWblNpdGUwOGtrdEtlTGhTcXZzbWxhZGd4U0JhZ19SMUdfWU5yaVU1VWVmcEpHTVFMRU1TQnd5TmZrTmh3akd2dTNVd2FWVzNnd001VV9vNy1MeUdCeEZoeFl3Y1NYc3Y5bHdmdWc?oc=5",
+    "source_url": "https://cleanup.seoul.go.kr",
+    "text": "잠실진주아파트 주택재건축정비사업조합  잠실진주아파트 주택재건축정비사업조합    정비사업 정보몽땅 "
    },
    {
     "title": "조합입찰공고",
@@ -1293,25 +1203,12 @@
    }
   ]
  },
- "이천역 예미지 센트럴파크(4차)": {
-  "fetched_at": "2026-12-10T01:31:22+09:00",
-  "articles": [
-   {
-    "title": "이천역 예미지 센트럴파크 임의공급 차 입주자모집공고 (4 )",
-    "source": "청약홈",
-    "date": "2026-11-18",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNHJfUFAyZjg2WTJBMm9teTRaN0Nva0RiZ0VwVkEyaS1CMlY4bExTQmZ2OTQybEJHUVhKTHhLb0ZiV0VCd1lUcXRMMDZTX3hQVFJyNVFBNXl3S283M0pNQl9NRkVTUm1ZT3U4VmZIdEQzZEJSMDVkSTJ1WTJvRXlWWWJUVF91bktNbDJQSzBtMlVyc2dHQkZCcm1maEdJOWVXWGFkbElHUEV3NjVLUDllbVl1WmtfNmdNYmZwSEJ1OEM0a21ra0xSdXZjTlY?oc=5",
-    "source_url": "https://static.applyhome.co.kr",
-    "text": "이천역 예미지 센트럴파크 임의공급 차 입주자모집공고 (4 )  이천역 예미지 센트럴파크 임의공급 차 입주자모집공고 (4 )    한국부동산원 주택청약 "
-   }
-  ]
- },
  "광주 송정 중흥S-클래스 파크뷰": {
-  "fetched_at": "2026-12-10T18:32:58+09:00",
+  "fetched_at": "2026-12-11T16:37:57+09:00",
   "articles": []
  },
  "e편한세상 헤이리": {
-  "fetched_at": "2026-12-10T18:33:00+09:00",
+  "fetched_at": "2026-12-11T16:37:59+09:00",
   "articles": [
    {
     "title": "2026년 주요업무 추진상황",
@@ -1324,7 +1221,7 @@
   ]
  },
  "강동한강 디에트르": {
-  "fetched_at": "2026-12-10T18:33:03+09:00",
+  "fetched_at": "2026-12-11T16:38:02+09:00",
   "articles": [
    {
     "title": "강동한강 디에트르 임의공급 입주자모집공고",
@@ -1337,7 +1234,7 @@
   ]
  },
  "고양 한신더휴 퍼스트원": {
-  "fetched_at": "2026-12-10T18:33:06+09:00",
+  "fetched_at": "2026-12-11T16:38:05+09:00",
   "articles": [
    {
     "title": "새소식 목록",
@@ -1348,20 +1245,12 @@
     "text": "새소식 목록  새소식 목록    안양시청 "
    },
    {
-    "title": "동소식 모아보기",
-    "source": "anyang.go.kr",
-    "date": "2026-12-06",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQWJkazRBeTVNZ2NGTUVMbVdCS2gzakxkLVI1REJZYmVIa2c2NUJsREFRM3pCOGktTWNfVUZvMTVPTkRUUE9jNnk5ZFZmVTRKekdLWWhIbHZoZXUzSXhSNExUNXk0OTVYQVVXVGN4NTdnRzAyTlFsRlR4bi1zMlozOFRsaUpQRUhOZFMtbnpEOWsxaUF4aGUzeWVsbW5EVXc0b1RUUE5TOXpnMGZvQkYzLXlSQjdSZmR3WWhjNVQteHMyZnVncF82M3EwZnFkWW5YS2dYOTl4ZkthQjhKby1jUV9LTQ?oc=5",
-    "source_url": "https://www.anyang.go.kr",
-    "text": "동소식 모아보기  동소식 모아보기    안양시청 "
-   },
-   {
-    "title": "동탄구청 > 행정복지센터 > 동탄5동 > 새소식",
-    "source": "hscity.go.kr",
-    "date": "2026-11-16",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU21sbXRlbUpKRXRwTXIyam1fUThHZmZHY3JGeUx6WnUxSnp2b3NGODFOVW1McklhQkE4WjZsb19lTWhuX1A1SXdrNjdLdWlpOVQwRk4wQ2YxQ25uZzMwVzd5ZEdkODRYYU1SM1hUYm9ndWZBTXpxZkRUTHhuWWk1dGRMUGRtQUZyZWppNVFaRDlTSFQyVTJzRDBuZFdvRkpVcnZlVzNDYXZiQlc1azNTQkVmZzhUbDVwbjRoVEd2OWNJUQ?oc=5",
-    "source_url": "https://www.hscity.go.kr",
-    "text": "동탄구청 > 행정복지센터 > 동탄5동 > 새소식  동탄구청 > 행정복지센터 > 동탄5동 > 새소식    화성시청 "
+    "title": "주택특별공급",
+    "source": "mss.go.kr",
+    "date": "2026-11-27",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoWDRwZVhZNktQNV9vbmcxd0xXY0hDYmpXclNJYmQ3ekpLTEc0MFozWVV2VlU4S2lLNUtxZzctNDY3STJ2eTZRTmFNXzBOaVY4QWgwUXQ2SVFOUU93OTRRcE5WSGUxT3NJbVN4VEtTeHdaWnFvVDBCdTdtckRrQ2s?oc=5",
+    "source_url": "https://www.mss.go.kr",
+    "text": "주택특별공급  주택특별공급    중소벤처기업부 "
    },
    {
     "title": "새소식",
@@ -1398,28 +1287,28 @@
   ]
  },
  "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택": {
-  "fetched_at": "2026-12-10T18:33:06+09:00",
+  "fetched_at": "2026-12-11T16:38:06+09:00",
   "articles": []
  },
  "용인 고림 동문 디 이스트": {
-  "fetched_at": "2026-12-10T18:33:01+09:00",
+  "fetched_at": "2026-12-11T16:38:01+09:00",
+  "articles": []
+ },
+ "중앙하이츠 원종역(4차)": {
+  "fetched_at": "2026-12-11T16:38:02+09:00",
   "articles": [
    {
-    "title": "민원안내 목록 | 남동구청 행정복지센터>구월3동>사이버민원실",
-    "source": "namdong.go.kr",
-    "date": "2026-12-05",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPenFpZUhDdVhvTTVxS2ZjYTcyLXpTdW9KZ29DaXNGbDBLMXQ5dms3a1J2YmN0NjVzMXotRWh4VVNUaHBEcFprejNJdzNka2JoTFRBOWJOVjhxR1JZc1JuX0o1WmZMcjdlblhFbGlfMkdRX255VDJ2QjhMaUNpVGQzLUtxbHVMN0k?oc=5",
-    "source_url": "https://www.namdong.go.kr",
-    "text": "민원안내 목록 | 남동구청 행정복지센터>구월3동>사이버민원실  민원안내 목록 | 남동구청 행정복지센터>구월3동>사이버민원실    남동구청 "
+    "title": "중앙하이츠 원종역 임의공급 (4차) 입주자모집공고",
+    "source": "청약홈",
+    "date": "2026-11-20",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaURFbzNPN1p4QnhWeS01QTJtWTdNWVRCY1hYM1VjR1lhVEJrd1pqZEl5dTU3UlAyYXJPcGlsZFV0aU5CWFNieXgtWHlKT3B1dXlLc3ZIZVRIX0dZMHdvZ1hxcWcxcGNoOVFGQzFFcmlwU3djMHpOUTZwOTl5eG42MnEzdGtFRWtZMDJlVHBvT212NHdKMFJwQ2o3ZUtrNDF2MU4yeDRaUWVaMGxfZk9aR1VGbVlHTUxKZ05DSDhUMTg0Y28tS2g3dGQyMlY?oc=5",
+    "source_url": "https://static.applyhome.co.kr",
+    "text": "중앙하이츠 원종역 임의공급 (4차) 입주자모집공고  중앙하이츠 원종역 임의공급 (4차) 입주자모집공고    한국부동산원 주택청약 "
    }
   ]
  },
- "중앙하이츠 원종역(4차)": {
-  "fetched_at": "2026-12-10T18:33:02+09:00",
-  "articles": []
- },
  "소사 휴먼빌": {
-  "fetched_at": "2026-12-10T18:33:05+09:00",
+  "fetched_at": "2026-12-11T16:38:04+09:00",
   "articles": [
    {
     "title": "새소식 목록",
@@ -1428,14 +1317,6 @@
     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQNTZQOFJOY2I4cHZUMkZJVmUwengzT0JqbWxnTkRSTGNaeXd2ZEs3c2hOYjdSckRCRjNVbXpqZUV3WVZJcFRsT0I2YUNtOTI2S04xblg2VzR3ZzRHaHF2Zkh6YzBHTFVvUURBcndjY0x0QTdtN2p3V1dmZUhqRlFvdjMxZ3Z0NWJySnVrYzRfclo5VkRyYkFVMGs5a2FzajhUbWVlRUVqdXF6SWNrM3Azb3pTTFhsNlJsc3h4Q2RjNml2dWF3TFFuYXNIUE9NR1BZcHM5blhoanBYdnRlN3hNR0FDWDBUODJlYUlTa1o3UnRZbVcwZkEyRFlOOG9FSUY2cS1OT1dXcUtKNm9RanViV0RqVEk5MjBkZm1wdw?oc=5",
     "source_url": "https://www.anyang.go.kr",
     "text": "새소식 목록  새소식 목록    안양시청 "
-   },
-   {
-    "title": "동소식 모아보기",
-    "source": "anyang.go.kr",
-    "date": "2026-12-06",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMko0Qk01dlNKSk9xbGZqWFlRa2gxS0Z6dWZ3ajBEY3hPbFZFVjRuUFhvLVlVWjRFM2VHWllKc1NJb0ZtMnRDemtScFFZOGJMSTdvek9oblQzemhmNFZaVXd0a1dwd0lrT2hUZkt6QjVhSmxTQ0owbk8xc0U1TERoRGpVZVowSEFnc0lSejdleTRSbzFIaDc0VDBHWGxEdnNvVHFDWEZoVU5nQTZLVldtRkwxaURyRm9EdUpyb3QxajA5MGdzM1JOa2lsUGxyQnI1eU1sRzRJY0VqSGZXYXhtZjNyWQ?oc=5",
-    "source_url": "https://www.anyang.go.kr",
-    "text": "동소식 모아보기  동소식 모아보기    안양시청 "
    },
    {
     "title": "동소식 모아보기",
@@ -1460,27 +1341,28 @@
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ3Zva2FFYTZGZUpGYWIzM0p4TDEwV192aXkxdnlWQzVoZmJJRzN6d3Ryem8wc3dTRl9fZDJkYVJUM3Y3VXZDd0pHaDEzUGtsTnE5dXdjT3FNUXFPZHNOQWc1YXBfU0hfRjRRRzNTMC05UmFXbkJNRkRCcFhaWnlvaTZrZ1hsbmsybjlNcXJHUEFCbC1FVGhhTkdWU0ZWYV82dmEzem5jc0ROYTZrakkyMk9CSQ?oc=5",
     "source_url": "https://paldal.suwon.go.kr",
     "text": "우만1동 > 수원광교 공공실버주택 (예비)입주자 모집 안내 및 신청접수 요  우만1동 > 수원광교 공공실버주택 (예비)입주자 모집 안내 및 신청접수 요    팔달구청 "
-   },
-   {
-    "title": "주택특별공급",
-    "source": "mss.go.kr",
-    "date": "2026-10-28",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVeVUyQk1LN1Zfb05QMXFIZEdVOEhoWEpqWlhVeGYwX1FLNmQwSl90c2JlT2lHNE1faHpaamlIUDFxeXVjWUV4VFhhSTUzQXEtYjY4eFZEMmxOVXNRY1BNbXpGSVg5cUdYczNtNHZIU1pkQnFYUmNnY3p0XzZ4eDA?oc=5",
-    "source_url": "https://www.mss.go.kr",
-    "text": "주택특별공급  주택특별공급    중소벤처기업부 "
    }
   ]
  },
  "동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급": {
-  "fetched_at": "2026-12-10T18:33:07+09:00",
-  "articles": []
+  "fetched_at": "2026-12-11T16:38:06+09:00",
+  "articles": [
+   {
+    "title": "동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급 입주자모집공고",
+    "source": "청약홈",
+    "date": "2026-06-15",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeU44SFM3NUY0ckdITnVkbjhNMnBMdUhobmlkNVR4Mjl1TDJXS2Rhb2lBN2o3VGZETEx1M2tLT3dGNTVVTWw1dnFaVFUyY2ktcG9DbEpGQTZya3lUWkJKcUlRd0w0bkFYblk4Ul9yY2FnTUEwS0ZLWmV5MEtNclhEcUV1X3hpU2VGNkpUZG8yd011ZjQxRXRpR29jU2F4Q25EalllVTRidVlFUHNVOVpkYlBsQUsyVkpuWVdNYlNSY082SkJRdnVfY2lSdG4?oc=5",
+    "source_url": "https://static.applyhome.co.kr",
+    "text": "동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급 입주자모집공고  동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급 입주자모집공고    한국부동산원 주택청약 "
+   }
+  ]
  },
  "판교TH212(2차)": {
-  "fetched_at": "2026-12-10T18:33:08+09:00",
+  "fetched_at": "2026-12-11T16:38:07+09:00",
   "articles": []
  },
  "더샵 분당하이스트(2차)": {
-  "fetched_at": "2026-12-10T18:33:09+09:00",
+  "fetched_at": "2026-12-11T16:38:08+09:00",
   "articles": [
    {
     "title": "더샵 분당하이스트 무순위(사후) 2차 입주자모집공고",
@@ -1517,7 +1399,7 @@
   ]
  },
  "동탄신도시 금강펜테리움 7차 센트럴파크(2차)": {
-  "fetched_at": "2026-12-10T18:33:10+09:00",
+  "fetched_at": "2026-12-11T16:38:09+09:00",
   "articles": [
    {
     "title": "구정정보 > 새소식 > 행정복지센터소식 > 광교2동",
@@ -1534,19 +1416,27 @@
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa1Nsa1F6cTJxUDM5U3Z0WHFPTTB4a3hhSXBIU3Q3UTlncE9DSS1sVVgtV0dnUGcyUFViNUM1OC1iZVVjR0ZXUkpfRG5uOEhacVNXaGg1Z0lfUXp0czU0UWR4ZnhzeU10YTF1N2VOaGZsMHNlWF8ySlVfTE9wSjJ5YUJtdktVMzVCMzM0aDFIQ1VRWjlBOXRQQVV3ZDByWVJYUmZXZWZjY3IzUGNHa3RfV04xOWxxZzltYXBUc1l2eEtrVnRLclNSRHdqVVI?oc=5",
     "source_url": "https://static.applyhome.co.kr",
     "text": "동탄신도시 금강펜테리움 7차 센트럴파크 무순위(사후) 2차 입주자모집공고(정정)  동탄신도시 금강펜테리움 7차 센트럴파크 무순위(사후) 2차 입주자모집공고(정정)    한국부동산원 주택청약 "
+   },
+   {
+    "title": "동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급 입주자모집공고",
+    "source": "청약홈",
+    "date": "2026-06-15",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeU44SFM3NUY0ckdITnVkbjhNMnBMdUhobmlkNVR4Mjl1TDJXS2Rhb2lBN2o3VGZETEx1M2tLT3dGNTVVTWw1dnFaVFUyY2ktcG9DbEpGQTZya3lUWkJKcUlRd0w0bkFYblk4Ul9yY2FnTUEwS0ZLWmV5MEtNclhEcUV1X3hpU2VGNkpUZG8yd011ZjQxRXRpR29jU2F4Q25EalllVTRidVlFUHNVOVpkYlBsQUsyVkpuWVdNYlNSY082SkJRdnVfY2lSdG4?oc=5",
+    "source_url": "https://static.applyhome.co.kr",
+    "text": "동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급 입주자모집공고  동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급 입주자모집공고    한국부동산원 주택청약 "
    }
   ]
  },
  "한화포레나 영흥숲(4차)": {
-  "fetched_at": "2026-12-10T18:33:11+09:00",
+  "fetched_at": "2026-12-11T16:38:11+09:00",
   "articles": [
    {
-    "title": "한화포레나 영흥숲 무순위(사후) (3차) 입주자모집공고",
+    "title": "한화포레나 영흥숲 무순위(사후) (4차) 입주자모집공고",
     "source": "청약홈",
-    "date": "2026-10-21",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMmhSVjUzbXdVX0dCcFdKV2lrbUlOaVUzbHhjZlU4d25tVUVVeTg3cnZsbkplRG1QTUd6cU4yZlg3TFJvWkN0UGNDYUtucUd2SEs5d3NtaFVZbnBXN1RrQUJJS0NCWjRRTnN0ZW5wYmwwUkdKNWJrUGozcmZJY0UyVFVXMy05Y1g1dFAzOFhtWXVDN3dxbkVYVDE3M1FkSzJCMXNyQ2lwSVVwaWpia1ZnakRoT1l3WXlwcHE3aHFhTTN4bE0xSVNGem4wUU0?oc=5",
+    "date": "2026-11-23",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSjdweXhrZGF1RXZLZFU5c2F1cXRZN1dJenA5SGk1VTVEYWJBZENYRnRxcjVJNVpKM1c1UndidnFiOHpsMDQ3aVRVeTF0Z2J1N3N4dWVicHVjZ0dWT2NkX1E2a1huMXNkbDd3endhTUdIM1BqVG1lTmFwSzRwRjRnQnBYX016X3pjakI0WFlLdlR4Z3lndXlfZnhkV1RhQjMzc1ZjRDZsOEZJbHJqRnZnc0I2S0VuLURiQmRBVkFSUzFvR2szNWZYV0h6cHg?oc=5",
     "source_url": "https://static.applyhome.co.kr",
-    "text": "한화포레나 영흥숲 무순위(사후) (3차) 입주자모집공고  한화포레나 영흥숲 무순위(사후) (3차) 입주자모집공고    부리남 "
+    "text": "한화포레나 영흥숲 무순위(사후) (4차) 입주자모집공고  한화포레나 영흥숲 무순위(사후) (4차) 입주자모집공고    한국부동산원 주택청약 "
    },
    {
     "title": "한화포레나 영흥숲 불법행위재공급 입주자모집공고",
@@ -1559,11 +1449,20 @@
   ]
  },
  "이천 서희스타힐스 SKY (조합원 취소분)": {
-  "fetched_at": "2026-12-10T18:33:12+09:00",
-  "articles": []
+  "fetched_at": "2026-12-11T16:38:11+09:00",
+  "articles": [
+   {
+    "title": "이천 서희스타힐스 SKY(조합원 취소분) 무순위(사후) 입주자모집공고",
+    "source": "청약홈",
+    "date": "2026-11-24",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUXdqaklDcXFXZkZEVDVfdjlMSzBveUZIcXN4cm81bVF0TWZIY2JWTXZiVll4SDBYRGxSOFdRZTYzaWNGUGc2aUlKcXVacVQ3NEczc2tZRUZxU0lFUmxpZ1VtVmRCU0RIOE9STy1wWkZwOHZMcEpEbGdLWkg0dXFaQ3Qzam5GaDBvMkhlVjdCa0dHdGp2WDgzcFVNamRHT0pNNGRRbzlySG1iN2lMSldXUVNUV255eUdZRVVhbHBxUkVnVkFKa1poeVI5LWI?oc=5",
+    "source_url": "https://static.applyhome.co.kr",
+    "text": "이천 서희스타힐스 SKY(조합원 취소분) 무순위(사후) 입주자모집공고  이천 서희스타힐스 SKY(조합원 취소분) 무순위(사후) 입주자모집공고    한국부동산원 주택청약 "
+   }
+  ]
  },
  "향남역 그로브 스위첸": {
-  "fetched_at": "2026-12-10T18:33:11+09:00",
+  "fetched_at": "2026-12-11T16:38:10+09:00",
   "articles": [
    {
     "title": "새소식 목록",
@@ -1624,7 +1523,7 @@
   ]
  },
  "청량리 롯데캐슬 하이루체": {
-  "fetched_at": "2026-12-10T18:33:13+09:00",
+  "fetched_at": "2026-12-11T16:38:12+09:00",
   "articles": [
    {
     "title": "청량리 롯데캐슬 하이루체 불법행위 재공급 입주자모집공고",
@@ -1645,7 +1544,7 @@
   ]
  },
  "병점복합타운 주복1블록 공공분양": {
-  "fetched_at": "2026-12-10T18:33:15+09:00",
+  "fetched_at": "2026-12-11T16:38:15+09:00",
   "articles": [
    {
     "title": "마이홈이란?",
@@ -1656,12 +1555,12 @@
     "text": "마이홈이란?  마이홈이란?    마이홈포털 "
    },
    {
-    "title": "마이홈 자가진단",
+    "title": "마이홈포털",
     "source": "마이홈(국토부)",
-    "date": "2025-01-21",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yMXF0dnBnLUtZSnZYajktM2Z3cWhwcHZaMG5oLWRkS3lSaVd5SzUwbDBwbVNEX2Y5MUxaakpBZy1UY0VrOGNpMW1YdGNrNTlVbTg5OWFCcEdJbGRERk5SMFVGaG9WWHc?oc=5",
+    "date": "2024-11-25",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2MXBfaFAyd0ZmLUE2VzZ2Y3llZGktNEs5WjJqM3hHYmVKV1d0WlVEMk1RZ0U5aTkwc2FsdkpsdG1iRUdMd1VyZlNpZXJBRDlsN3pVVnZiaE1XbE9iWXZoX2lwOUtRVWp5SGNMT29B?oc=5",
     "source_url": "https://m.myhome.go.kr",
-    "text": "마이홈 자가진단  마이홈 자가진단    마이홈포털 "
+    "text": "마이홈포털  마이홈포털    마이홈포털 "
    },
    {
     "title": "LH공사 | 공공분양 | 임대/분양 정보",
@@ -1674,7 +1573,7 @@
   ]
  },
  "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)": {
-  "fetched_at": "2026-12-10T18:33:15+09:00",
+  "fetched_at": "2026-12-11T16:38:14+09:00",
   "articles": [
    {
     "title": "새소식 목록",
@@ -1709,14 +1608,6 @@
     "text": "(민간분양) '용인반도체클러스터 동일하이빌 파크밸리 2단지' 장애인 기관추천 특별공급 신청 접수 알림  (민간분양) '용인반도체클러스터 동일하이빌 파크밸리 2단지' 장애인 기관추천 특별공급 신청 접수 알림    남동구청 "
    },
    {
-    "title": "동탄구청 > 행정복지센터 > 동탄5동 > 새소식",
-    "source": "hscity.go.kr",
-    "date": "2026-11-16",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU21sbXRlbUpKRXRwTXIyam1fUThHZmZHY3JGeUx6WnUxSnp2b3NGODFOVW1McklhQkE4WjZsb19lTWhuX1A1SXdrNjdLdWlpOVQwRk4wQ2YxQ25uZzMwVzd5ZEdkODRYYU1SM1hUYm9ndWZBTXpxZkRUTHhuWWk1dGRMUGRtQUZyZWppNVFaRDlTSFQyVTJzRDBuZFdvRkpVcnZlVzNDYXZiQlc1azNTQkVmZzhUbDVwbjRoVEd2OWNJUQ?oc=5",
-    "source_url": "https://www.hscity.go.kr",
-    "text": "동탄구청 > 행정복지센터 > 동탄5동 > 새소식  동탄구청 > 행정복지센터 > 동탄5동 > 새소식    화성시청 "
-   },
-   {
     "title": "인천광역시 검단구 아라1동 행정복지센터",
     "source": "geomdan.go.kr",
     "date": "2026-11-16",
@@ -1725,25 +1616,25 @@
     "text": "인천광역시 검단구 아라1동 행정복지센터  인천광역시 검단구 아라1동 행정복지센터    인천광역시 검단구청 "
    },
    {
-    "title": "인천광역시 아라2동 행정복지센터",
-    "source": "geomdan.go.kr",
-    "date": "2026-11-10",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb3dTQVlYOERPeHJWNk43am9BSlY2eFBObXUtMFg5SE9hU2xocU9uS0ZyUDVtRXNBZTNGNHdCX21rY1lKTkNzcXhESG9jX0J3MmhoWGtQdG9mRjMtOEZacGxYaDJ6RHAtQ3RyS0lfTmtTR2NDTXR0aGxXZGJ5cEhYZlZ0dThfWGl6VFo5WF9pNzBpZWtQd3k2eg?oc=5",
-    "source_url": "https://www.geomdan.go.kr",
-    "text": "인천광역시 아라2동 행정복지센터  인천광역시 아라2동 행정복지센터    인천광역시 검단구청 "
-   },
-   {
     "title": "동행정복지센터공지",
     "source": "goyang.go.kr",
     "date": "2026-11-09",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3owT1I5ZVl6alJIWWM5RnZlX29nWVF6aXRFTXZENS1tb1hrTHdlcWdRMlJOMUItNWhzY2laLWwzc0RDV2lTWHp1QlZZVzliczRWTXBlMHF6MEw1NFE2QmwzdmlPU0EyTE9sVi1neFV1dmFOekxEQlZXc2J6WGdONkk4MnBsdjZ2dUlBOElBc1RqVmNtelBHWlFrckJvNm1RX0laZm13YXYyTTZwT1FlbnJISVZzelRZUXlJ?oc=5",
     "source_url": "https://www.goyang.go.kr",
     "text": "동행정복지센터공지  동행정복지센터공지    고양시청 "
+   },
+   {
+    "title": "(새소식2026-119)(#용인)'용인 반도체클러스터 동일하이빌 파크밸리 2단지' 서울시 장애인 특별공급 기관추천 안내",
+    "source": "서울시",
+    "date": "2026-11-05",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4YlQ4cEdsT1BfcjVTd3daR2dsc0pucGJrdlI2djVGb1pXUFExa090cnB1SWdIa2VxYkJUTk01REFnNUs5OVFvQ3c4emY2WlZZOExaaU1JeGJaQ2tL?oc=5",
+    "source_url": "https://news.seoul.go.kr",
+    "text": "(새소식2026-119)(#용인)'용인 반도체클러스터 동일하이빌 파크밸리 2단지' 서울시 장애인 특별공급 기관추천 안내  (새소식2026-119)(#용인)'용인 반도체클러스터 동일하이빌 파크밸리 2단지' 서울시 장애인 특별공급 기관추천 안내    분야별정보 "
    }
   ]
  },
  "금정역 개성로니엘(5차)": {
-  "fetched_at": "2026-12-10T18:33:14+09:00",
+  "fetched_at": "2026-12-11T16:38:13+09:00",
   "articles": [
    {
     "title": "금정역 개성로니엘 임의공급(5차) 입주자모집공고",
@@ -1756,11 +1647,11 @@
   ]
  },
  "e편한세상 시흥장현 퍼스트베뉴": {
-  "fetched_at": "2026-12-10T18:33:16+09:00",
+  "fetched_at": "2026-12-11T16:38:16+09:00",
   "articles": []
  },
  "의왕역 한신더휴(조합원 취소분)": {
-  "fetched_at": "2026-12-10T18:33:23+09:00",
+  "fetched_at": "2026-12-11T16:38:23+09:00",
   "articles": [
    {
     "title": "새소식 목록",
@@ -1779,28 +1670,12 @@
     "text": "동소식 모아보기 목록 - 만안구청  동소식 모아보기 목록 - 만안구청    안양시청 "
    },
    {
-    "title": "우리동 소식 목록 - 석수2동 - 만안구청",
-    "source": "anyang.go.kr",
-    "date": "2026-12-06",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR0NRZXFqb3YyLXREUkd3aHlqc3hUbHBPS2JMbm1obUp0N2Y0Z2lwRWlmY1lzdWpBd0ZsQl9WVGVmR19HYXVZNTR4UmhSQXNnZlBUUlFrS1JnQkFVWWVTdEZDbFF4dE1kNUdJVTFKdjBoclpMUnFieHZQcUJ0VnNsOVJ6T1Npc1pDdGJ5b01lZnpDVE1JUkctQzRhMnE5TzNkVE9RdWp5cDRfNUZuNUJVOGl5cVdZOWU1Z1RJZHVOYkdKZ09hRzdmc09hWnNBNVl1c1ZzVThFVnBZSWhDQzA0NHpB?oc=5",
-    "source_url": "https://www.anyang.go.kr",
-    "text": "우리동 소식 목록 - 석수2동 - 만안구청  우리동 소식 목록 - 석수2동 - 만안구청    안양시청 "
-   },
-   {
     "title": "동행정복지센터공지",
     "source": "goyang.go.kr",
     "date": "2026-11-09",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3owT1I5ZVl6alJIWWM5RnZlX29nWVF6aXRFTXZENS1tb1hrTHdlcWdRMlJOMUItNWhzY2laLWwzc0RDV2lTWHp1QlZZVzliczRWTXBlMHF6MEw1NFE2QmwzdmlPU0EyTE9sVi1neFV1dmFOekxEQlZXc2J6WGdONkk4MnBsdjZ2dUlBOElBc1RqVmNtelBHWlFrckJvNm1RX0laZm13YXYyTTZwT1FlbnJISVZzelRZUXlJ?oc=5",
     "source_url": "https://www.goyang.go.kr",
     "text": "동행정복지센터공지  동행정복지센터공지    고양시청 "
-   },
-   {
-    "title": "인천광역시 검단구 아라1동 행정복지센터",
-    "source": "geomdan.go.kr",
-    "date": "2026-07-24",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTTJZQVhaYXFkSUVFYm1wcWRxLTN2OEU5SnBGNUFDMFB4bU1qOUxmMmlIRjNiTGhIeGktYUlGeFE0VU50akEyc0RTNWd6OGpUb054TGJFNDdBcHBGckJFMHVDOWpoaVpWdGFiTGJhTUhhVmI3WWljcVloVzlOYzg4YXNhd2ZicWJiZktKaEg1czBNa1BRTW1mdg?oc=5",
-    "source_url": "https://www.geomdan.go.kr",
-    "text": "인천광역시 검단구 아라1동 행정복지센터  인천광역시 검단구 아라1동 행정복지센터    인천광역시 검단구청 "
    },
    {
     "title": "인천광역시 아라2동 행정복지센터",
@@ -1821,7 +1696,7 @@
   ]
  },
  "용인반도체클러스터 라온프라이빗 파크원": {
-  "fetched_at": "2026-12-10T18:33:20+09:00",
+  "fetched_at": "2026-12-11T16:38:20+09:00",
   "articles": [
    {
     "title": "(추천명단)(#용인)'용인 반도체클러스터 라온프라이빗 파크원' 서울시 장애인 특별공급 기관추천 명단",
@@ -1856,22 +1731,6 @@
     "text": "공지사항 목록 | 남동구청 행정복지센터>만수2동>우리동소식  공지사항 목록 | 남동구청 행정복지센터>만수2동>우리동소식    남동구청 "
    },
    {
-    "title": "공지사항 목록 | 남동구청 행정복지센터>간석4동>우리동소식",
-    "source": "namdong.go.kr",
-    "date": "2026-12-07",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYzRUVWdHQUUya1A3SnVuLWNrenZVYUxNV1FnZHQ0NHZTQm5jckJBRk01ZV9DaGxlTkdkeFhJSzNjMjUzMDZSZ0xibnF5a19vMzZNVjNWSWtidmJKVnMzV2xkZl9reURETElfa2NmbzJIbzV4eDdCTHl3eGpmRDhZZ3dNM3RwSDl0YTdob0JXejM2THlCTHZVVzllN19vdw?oc=5",
-    "source_url": "https://www.namdong.go.kr",
-    "text": "공지사항 목록 | 남동구청 행정복지센터>간석4동>우리동소식  공지사항 목록 | 남동구청 행정복지센터>간석4동>우리동소식    남동구청 "
-   },
-   {
-    "title": "동소식 모아보기",
-    "source": "anyang.go.kr",
-    "date": "2026-12-06",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMko0Qk01dlNKSk9xbGZqWFlRa2gxS0Z6dWZ3ajBEY3hPbFZFVjRuUFhvLVlVWjRFM2VHWllKc1NJb0ZtMnRDemtScFFZOGJMSTdvek9oblQzemhmNFZaVXd0a1dwd0lrT2hUZkt6QjVhSmxTQ0owbk8xc0U1TERoRGpVZVowSEFnc0lSejdleTRSbzFIaDc0VDBHWGxEdnNvVHFDWEZoVU5nQTZLVldtRkwxaURyRm9EdUpyb3QxajA5MGdzM1JOa2lsUGxyQnI1eU1sRzRJY0VqSGZXYXhtZjNyWQ?oc=5",
-    "source_url": "https://www.anyang.go.kr",
-    "text": "동소식 모아보기  동소식 모아보기    안양시청 "
-   },
-   {
     "title": "구정정보 > 새소식 > 행정복지센터소식 > 영통2동",
     "source": "yt.suwon.go.kr",
     "date": "2026-12-06",
@@ -1880,17 +1739,33 @@
     "text": "구정정보 > 새소식 > 행정복지센터소식 > 영통2동  구정정보 > 새소식 > 행정복지센터소식 > 영통2동    영통구청 "
    },
    {
-    "title": "인천광역시 불로대곡동 행정복지센터",
+    "title": "인천광역시 검단구 아라1동 행정복지센터",
     "source": "geomdan.go.kr",
-    "date": "2026-11-20",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLTNKc01mRmdReUhYZjlYcHdFVE5MX2FVRnI1RmhaVXJWdG9ueHpETHdWZlB1cXZIVng5VmRKT3NjN1NVc0NDQk5IblZ0WFl3QWJGN0R0Z1kxcnhWRVhCRVV6OEt3N2JublMyT3FqYkF4MEduMmZWYVhfbFdVRVJQOU9wX2xCNXlyTFp2UkU3bVdqZTRreUg0?oc=5",
+    "date": "2026-11-18",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV1FXdlBxR01XZUZZWVVrTWpaUGVDLU9yNUJlbEpZZ1VUQVhJTDUtd3hrNkFEN3dOM2N3TlpYSFpqMEN1Wm5rM1E1Vjl1Mk80czBkWjZLSUZHM0l4bHpzQzlVQ1pDVldaYjN2MDl4aUE2RDZYOE9QN1Nsa2wxenlQbnBwVXZlOGJ3b1B6eFJVMEVFN21UYmt2Yg?oc=5",
     "source_url": "https://www.geomdan.go.kr",
-    "text": "인천광역시 불로대곡동 행정복지센터  인천광역시 불로대곡동 행정복지센터    인천광역시 검단구청 "
+    "text": "인천광역시 검단구 아라1동 행정복지센터  인천광역시 검단구 아라1동 행정복지센터    인천광역시 검단구청 "
+   },
+   {
+    "title": "(새소식2026-121)(#용인)'용인 반도체클러스터 라온프라이빗 파크원' 서울시 장애인 특별공급 기관추천 안내",
+    "source": "서울시",
+    "date": "2026-11-05",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBscEZRSk1abmt1eEJLUkhjSUJfTmxWSDNDNmhZeEtoaGlTZnVPRVplWWZMOG4ycDJydkhmQ25uYThOZ2xuMmw0eW5vcFhqZ1Y4Q19nSE9LWHc1U0Jl?oc=5",
+    "source_url": "https://news.seoul.go.kr",
+    "text": "(새소식2026-121)(#용인)'용인 반도체클러스터 라온프라이빗 파크원' 서울시 장애인 특별공급 기관추천 안내  (새소식2026-121)(#용인)'용인 반도체클러스터 라온프라이빗 파크원' 서울시 장애인 특별공급 기관추천 안내    분야별정보 "
+   },
+   {
+    "title": "주택특별공급",
+    "source": "mss.go.kr",
+    "date": "2026-11-02",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HeTVWRF92WmViQUFSd1Y5T0dnaUdVZEpqSnpwSlFIRXZwLTZKQUtQWmxmV0picWEtclpONEdzOWFzZlBPUm8zTTJZa1YtRnJGcWlyaHRRQ2I0Q0J6WUxwNmp4WjFybE12OEliSXAyNUp0cEFJODRfczE1bEVrSm8?oc=5",
+    "source_url": "https://www.mss.go.kr",
+    "text": "주택특별공급  주택특별공급    중소벤처기업부 "
    }
   ]
  },
  "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)": {
-  "fetched_at": "2026-12-10T18:33:21+09:00",
+  "fetched_at": "2026-12-11T16:38:21+09:00",
   "articles": [
    {
     "title": "병점구청 > 행정복지센터 > 반월동 > 새소식",
@@ -1899,19 +1774,11 @@
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSWxKWDl3bTFSWlJkWFVUb2FfR2ZUR1k0ZVdjTmlUb3RRRWRtUmJBX1JMV3ZJMm9ocFpxc3NLQ1dpMHpua2NOaTJDR3R6ZzRfaERoc2xtX09oV1RDUVV5XzlPcHluWVB3STA0a3A1Z0ZsTVFmUnp1d29feTk1SnpSd3BpZU1NcFZVVC1LSHlYc1lOc2t6bC1FZXhPNTVzeXYtY3owNnJ6SmQ0aG9ab3VrdHhFa1ZnS25vQlNmdU9UV0EzVElXSlE?oc=5",
     "source_url": "https://www.hscity.go.kr",
     "text": "병점구청 > 행정복지센터 > 반월동 > 새소식  병점구청 > 행정복지센터 > 반월동 > 새소식    화성시청 "
-   },
-   {
-    "title": "게시판 관리",
-    "source": "hscity.go.kr",
-    "date": "2026-07-16",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDB1MXJ0aWhldDF0emRPU3VKbjJFSF9IUExzLXNPUWF4RnZPWnRMdmJzWEFxTzRyMGJCN1JDNnpXcTgwSDZkWWdMVU1aRHNKb3NLZ0kwWnM5QVVFMUZLUEtOQUZEVXJuc1V1QVF3TUVOOVNuaE5nRkxXdW43SWVSRzc1WEVtMHhZQm9TMENnaHZrV18zei1TM25WRVBpcnI1TDlj?oc=5",
-    "source_url": "https://www.hscity.go.kr",
-    "text": "게시판 관리  게시판 관리    화성시청 "
    }
   ]
  },
  "서초 롯데캐슬 아트팰리스": {
-  "fetched_at": "2026-12-10T18:33:22+09:00",
+  "fetched_at": "2026-12-11T16:38:22+09:00",
   "articles": [
    {
     "title": "(추천명단)(#서초구)’서초 롯데캐슬 아트팰리스’ 서울시 장애인 특별공급 기관추천 명단",
@@ -1920,6 +1787,14 @@
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RQTV5NThpV3Rmbkx5XzgxMTRONnlkUkFNX2xUTnAyVU5CS3MtemVZX3Zod2dnVGJUendURTdhVmVtZ2ZpTGt1aDNoc2YyQjdzQ1hWSVNmQzZlN3dp?oc=5",
     "source_url": "https://news.seoul.go.kr",
     "text": "(추천명단)(#서초구)’서초 롯데캐슬 아트팰리스’ 서울시 장애인 특별공급 기관추천 명단  (추천명단)(#서초구)’서초 롯데캐슬 아트팰리스’ 서울시 장애인 특별공급 기관추천 명단    분야별정보 "
+   },
+   {
+    "title": "주택특별공급 - 알림소식 - 서울지방중소벤처기업청",
+    "source": "mss.go.kr",
+    "date": "2026-12-08",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95cE9JSkpGSV9DY3dZbUotYW5iN1JOeGZLVmhmM2VKamplblByOVZGVUVkNkg0bjhFc0I1aVgtdkFlTDVjVzR2aG1wZUdFT2NyUXZJcmxlZTU5clk3dlg5bUNjZm9kRHRjWldCckNmUUV2eVJxanRuVzgyQQ?oc=5",
+    "source_url": "https://www.mss.go.kr",
+    "text": "주택특별공급 - 알림소식 - 서울지방중소벤처기업청  주택특별공급 - 알림소식 - 서울지방중소벤처기업청    중소벤처기업부 "
    },
    {
     "title": "(일정변경)(#서초구)'서초 롯데캐슬 아트팰리스' 서울시 장애인 특별공급 기관추천 일정 1차 변경 안내",
@@ -1960,19 +1835,11 @@
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qQ0RlVFctRlZhSnZWSFVPS0ZSUkdsS3I1TUV4eTJ6N1FqZTljMjZMSmVUbGtqX0NvMThFOWVVREphRW84MGUydk8tN3JreU53bEE?oc=5",
     "source_url": "https://www.mss.go.kr",
     "text": "서울지방중소벤처기업청  서울지방중소벤처기업청    중소벤처기업부 "
-   },
-   {
-    "title": "새소식",
-    "source": "서울시",
-    "date": "2019-09-10",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40Z0xqZU1oTVlPWS1lVlM2MXlsRFlrVkhBOUtFZ1hJd1E1WUVzQnk0dm9ibFRjZnlXeVgyVXdyOWRoN194NVZodnd1VkljVklwU3lZ?oc=5",
-    "source_url": "https://news.seoul.go.kr",
-    "text": "새소식  새소식    분야별정보 "
    }
   ]
  },
  "의정부법조타운지구 S1블록 공공분양주택": {
-  "fetched_at": "2026-12-10T18:33:23+09:00",
+  "fetched_at": "2026-12-11T16:38:24+09:00",
   "articles": [
    {
     "title": "마이홈이란?",
@@ -1985,7 +1852,7 @@
   ]
  },
  "의정부법조타운지구 S3블록 공공분양주택": {
-  "fetched_at": "2026-12-10T18:33:24+09:00",
+  "fetched_at": "2026-12-11T16:38:25+09:00",
   "articles": [
    {
     "title": "마이홈이란?",
@@ -1998,7 +1865,7 @@
   ]
  },
  "풍무역세권 수자인 그라센트 2차(6차)": {
-  "fetched_at": "2026-12-10T18:33:19+09:00",
+  "fetched_at": "2026-12-11T16:38:19+09:00",
   "articles": [
    {
     "title": "풍무역세권 수자인 그라센트 2차 임의공급(2차) 입주자모집공고",
@@ -2007,6 +1874,40 @@
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTXhYZzd5S19qOVpjT3h4VG9UVUJxZVZ4NmFpaVhHdmRsLXJucXczalF4MXNtNkhYaFdla2VhR1o5S2V0OEZRNmpGRC03TGNPTUcwblRkR29xUUlvczlxX3ZoOEZRTmtDTDBxM25ieHJfTnlCQVctck1jLUhIbEcyMUxKWnVnSUhTWVpuSU5qdkt5ZzhUR2doQm1nSmU3SEhseVF0SEp1Wk80SEV1S3VjenpZS2ZmaE5uOFNQQktHaElGZkVEQWZPZnFWNEE?oc=5",
     "source_url": "https://static.applyhome.co.kr",
     "text": "풍무역세권 수자인 그라센트 2차 임의공급(2차) 입주자모집공고  풍무역세권 수자인 그라센트 2차 임의공급(2차) 입주자모집공고    한국부동산원 주택청약 "
+   }
+  ]
+ },
+ "서울대벤처타운역 푸르지오": {
+  "fetched_at": "2026-12-11T16:38:24+09:00",
+  "articles": [
+   {
+    "title": "서울대벤처타운역 푸르지오 임의공급 입주자모집공고",
+    "source": "청약홈",
+    "date": "2026-12-10",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOUoyYWJhWmxBel9vdDNreV93THZpM1JYZkhyMGs4U2xPWk05WlRONGFfZHhKVDhhSDVEdFV0T3g1YXZoYlRhRFVySlVsdFRjUU9rYUtOdXg0UzVRakpxdGxxSk9pSWRmMk9YVUxQMktqeGQ3bDFjeGNRMWJ2aTBWUFNnNTBsRGtKSUcwa2VKSHFrN1J1Y1BIb3JrT3c4bXZsTE5oeFRzYzJ4SlRNZGFvOUp1a25qbWhrSEg4cElXQWJGRWJLOFI5UEgtdDk?oc=5",
+    "source_url": "https://static.applyhome.co.kr",
+    "text": "서울대벤처타운역 푸르지오 임의공급 입주자모집공고  서울대벤처타운역 푸르지오 임의공급 입주자모집공고    한국부동산원 주택청약 "
+   }
+  ]
+ },
+ "천왕역 모아엘가 트레뷰(12차)": {
+  "fetched_at": "2026-12-11T16:38:26+09:00",
+  "articles": [
+   {
+    "title": "무더위 피하기 좋은 신상 도서관! 인문학 특화 '구로천왕도서관'",
+    "source": "서울시",
+    "date": "2026-07-31",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aYXJFeHZjMjVXY2ZBVkNEalZmbEFXLXRlOHExamVucnBSYzFfbFAtRXhERUJNbHVCR3VqYVFpWVRrTmd6cTNGdkp2S2NlSC1rZHFnODVBUVc?oc=5",
+    "source_url": "https://mediahub.seoul.go.kr",
+    "text": "무더위 피하기 좋은 신상 도서관! 인문학 특화 '구로천왕도서관'  무더위 피하기 좋은 신상 도서관! 인문학 특화 '구로천왕도서관'    서울특별시 "
+   },
+   {
+    "title": "신축아파트에서 만난 공공도서관 '구로천왕도서관'",
+    "source": "서울시",
+    "date": "2026-07-24",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50Z1VFQzNiNUJJNjdhdXNocTZfQWlleFFMSGhsaXlWWUJmTDYxek9KbHVyU2xrOFU5UGFCVWhGNlAwTVhEODI1OW5LQkJMek9jX0Q4Ui1aQnE?oc=5",
+    "source_url": "https://mediahub.seoul.go.kr",
+    "text": "신축아파트에서 만난 공공도서관 '구로천왕도서관'  신축아파트에서 만난 공공도서관 '구로천왕도서관'    서울특별시 "
    }
   ]
  }

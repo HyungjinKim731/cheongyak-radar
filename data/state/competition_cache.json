@@ -3347,9 +3347,9 @@
   "rank1_req": 579,
   "rank1_avg": 14.12,
   "rank1_max": 15.86,
-  "score_min": null,
-  "score_max": null,
-  "score_avg": null,
+  "score_min": 0,
+  "score_max": 63,
+  "score_avg": 28.5,
   "available": true
  },
  "apt:2026000575:2026000575": {
