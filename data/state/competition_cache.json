@@ -3805,26 +3805,118 @@
   "available": true
  },
  "apt:2026000547:2026000547": {
-  "types": [],
-  "rank1_supply": null,
-  "rank1_req": null,
-  "rank1_avg": null,
-  "rank1_max": null,
+  "types": [
+   {
+    "type": "035.3230",
+    "supply": 16,
+    "req": 332,
+    "rates": {
+     "해당지역": "20.75",
+     "기타지역": "-"
+    }
+   },
+   {
+    "type": "037.9190A",
+    "supply": 16,
+    "req": 122,
+    "rates": {
+     "해당지역": "7.63",
+     "기타지역": "-"
+    }
+   },
+   {
+    "type": "037.8344B",
+    "supply": 19,
+    "req": 426,
+    "rates": {
+     "해당지역": "22.42",
+     "기타지역": "-"
+    }
+   },
+   {
+    "type": "037.6645C",
+    "supply": 14,
+    "req": 84,
+    "rates": {
+     "해당지역": "6.00",
+     "기타지역": "-"
+    }
+   },
+   {
+    "type": "039.9628B",
+    "supply": 18,
+    "req": 716,
+    "rates": {
+     "해당지역": "39.78",
+     "기타지역": "-"
+    }
+   },
+   {
+    "type": "046.7159",
+    "supply": 9,
+    "req": 577,
+    "rates": {
+     "해당지역": "64.11",
+     "기타지역": "-"
+    }
+   }
+  ],
+  "rank1_supply": 92,
+  "rank1_req": 2257,
+  "rank1_avg": 24.53,
+  "rank1_max": 64.11,
   "score_min": null,
   "score_max": null,
   "score_avg": null,
-  "available": false
+  "available": true
  },
  "apt:2026000618:2026000618": {
-  "types": [],
-  "rank1_supply": null,
-  "rank1_req": null,
-  "rank1_avg": null,
-  "rank1_max": null,
+  "types": [
+   {
+    "type": "049.9881",
+    "supply": 1,
+    "req": 7,
+    "rates": {
+     "해당지역": "7.00",
+     "기타지역": "-"
+    }
+   },
+   {
+    "type": "059.9942A",
+    "supply": 2,
+    "req": 91,
+    "rates": {
+     "해당지역": "2.00",
+     "기타지역": "-"
+    }
+   },
+   {
+    "type": "074.9930",
+    "supply": 2,
+    "req": 22,
+    "rates": {
+     "해당지역": "(△2)",
+     "기타지역": "11.00"
+    }
+   },
+   {
+    "type": "084.9956A",
+    "supply": 5,
+    "req": 20,
+    "rates": {
+     "해당지역": "1.00",
+     "기타지역": "-"
+    }
+   }
+  ],
+  "rank1_supply": 10,
+  "rank1_req": 140,
+  "rank1_avg": 14.0,
+  "rank1_max": 11.0,
   "score_min": null,
   "score_max": null,
   "score_avg": null,
-  "available": false
+  "available": true
  },
  "remndr:2026910315:2026910315": {
   "types": [
@@ -3899,6 +3991,63 @@
   "available": true
  },
  "opt:2026940269:2026940269": {
+  "types": [
+   {
+    "type": "105.2083",
+    "supply": 6,
+    "req": 0,
+    "rates": {}
+   }
+  ],
+  "rank1_supply": 6,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": true
+ },
+ "apt:2026000595:2026000595": {
+  "types": [
+   {
+    "type": "059.9800A",
+    "supply": 165,
+    "req": 27,
+    "rates": {
+     "해당지역": "(△157)",
+     "기타지역": "(△138)"
+    }
+   },
+   {
+    "type": "059.9800B",
+    "supply": 107,
+    "req": 11,
+    "rates": {
+     "해당지역": "(△106)",
+     "기타지역": "(△96)"
+    }
+   },
+   {
+    "type": "084.9800",
+    "supply": 184,
+    "req": 24,
+    "rates": {
+     "해당지역": "(△183)",
+     "기타지역": "(△160)"
+    }
+   }
+  ],
+  "rank1_supply": 456,
+  "rank1_req": 62,
+  "rank1_avg": 0.14,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": true
+ },
+ "apt:2026000621:2026000621": {
   "types": [],
   "rank1_supply": null,
   "rank1_req": null,
@@ -3908,5 +4057,40 @@
   "score_max": null,
   "score_avg": null,
   "available": false
+ },
+ "apt:2026000617:2026000617": {
+  "types": [],
+  "rank1_supply": null,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": false
+ },
+ "remndr:2026910314:2026910314": {
+  "types": [
+   {
+    "type": "084.5396A",
+    "supply": 12,
+    "req": 0,
+    "rates": {}
+   },
+   {
+    "type": "084.8949B",
+    "supply": 6,
+    "req": 0,
+    "rates": {}
+   }
+  ],
+  "rank1_supply": 18,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": true
  }
 }
