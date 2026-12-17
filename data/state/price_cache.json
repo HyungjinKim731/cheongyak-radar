@@ -6699,5 +6699,83 @@
     "SPSPLY_HSHLDCO": 2
    }
   ]
+ },
+ "apt:2026000646:2026000646": {
+  "v": 2,
+  "models": [
+   {
+    "HOUSE_TY": "084.9700A",
+    "SUPLY_AR": "109.6825",
+    "LTTOT_TOP_AMOUNT": "57936",
+    "SUPLY_HSHLDCO": 127,
+    "SPSPLY_HSHLDCO": 388
+   },
+   {
+    "HOUSE_TY": "084.9700B",
+    "SUPLY_AR": "109.9725",
+    "LTTOT_TOP_AMOUNT": "57261",
+    "SUPLY_HSHLDCO": 41,
+    "SPSPLY_HSHLDCO": 118
+   },
+   {
+    "HOUSE_TY": "084.9700C",
+    "SUPLY_AR": "110.0425",
+    "LTTOT_TOP_AMOUNT": "57267",
+    "SUPLY_HSHLDCO": 21,
+    "SPSPLY_HSHLDCO": 58
+   }
+  ]
+ },
+ "apt:2026000645:2026000645": {
+  "v": 2,
+  "models": [
+   {
+    "HOUSE_TY": "058.1400A",
+    "SUPLY_AR": "81.0218",
+    "LTTOT_TOP_AMOUNT": "45398",
+    "SUPLY_HSHLDCO": 116,
+    "SPSPLY_HSHLDCO": 330
+   },
+   {
+    "HOUSE_TY": "058.4900B",
+    "SUPLY_AR": "81.5628",
+    "LTTOT_TOP_AMOUNT": "44989",
+    "SUPLY_HSHLDCO": 37,
+    "SPSPLY_HSHLDCO": 92
+   },
+   {
+    "HOUSE_TY": "058.1600C",
+    "SUPLY_AR": "81.1276",
+    "LTTOT_TOP_AMOUNT": "44725",
+    "SUPLY_HSHLDCO": 29,
+    "SPSPLY_HSHLDCO": 75
+   }
+  ]
+ },
+ "apt:2026000640:2026000640": {
+  "v": 2,
+  "models": [
+   {
+    "HOUSE_TY": "084.9700A",
+    "SUPLY_AR": "110.7078",
+    "LTTOT_TOP_AMOUNT": "57146",
+    "SUPLY_HSHLDCO": 116,
+    "SPSPLY_HSHLDCO": 346
+   },
+   {
+    "HOUSE_TY": "084.9700B",
+    "SUPLY_AR": "111.1178",
+    "LTTOT_TOP_AMOUNT": "56578",
+    "SUPLY_HSHLDCO": 36,
+    "SPSPLY_HSHLDCO": 117
+   },
+   {
+    "HOUSE_TY": "084.9700C",
+    "SUPLY_AR": "111.1278",
+    "LTTOT_TOP_AMOUNT": "56657",
+    "SUPLY_HSHLDCO": 27,
+    "SPSPLY_HSHLDCO": 48
+   }
+  ]
  }
 }
