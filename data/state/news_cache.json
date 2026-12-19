@@ -171,8 +171,16 @@
   "articles": []
  },
  "제일풍경채 광주 포에듀": {
-  "fetched_at": "2026-12-18T04:46:43+09:00",
+  "fetched_at": "2026-12-19T09:27:13+09:00",
   "articles": [
+   {
+    "title": "동소식 모아보기",
+    "source": "anyang.go.kr",
+    "date": "2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPX3c0SzVyVHp4aTVkZWdpSnI4dzVnTmtubTExYzBYdFJpcURsRFd2R0xKUjhEVUxWZWZ2WVZNT3JYZHhmUzNjNmFhaUNVNG1sX0pMNFZqRW9VUDNfWGFmcWs3ajZpZjhHNE9wdkY0VjVyQVBhUHBJLVZWTzdGbFZETXRJa2l4OTF2RkVQU01CdlFQbTNReUE0T2xXN3hiVUpORml6ejNSV2FOWWZzQU9iY0kxOGtFNEZzLTRwdExsUzJuTVR5aW40T0w3dFozZDNHRmVybU5Qc1FxY1lYNG1nY2lSMA?oc=5",
+    "source_url": "https://www.anyang.go.kr",
+    "text": "동소식 모아보기  동소식 모아보기    안양시청 "
+   },
    {
     "title": "우리동 소식 목록 - 달안동 - 동안구청",
     "source": "anyang.go.kr",
@@ -180,6 +188,14 @@
     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdFB6U0tKYWRKZjdRQmFjbldKWWFzNFY3WUNGUFc4YWwwZzdjZmk0ZzBKRVpWZG1QOVE5V28wY08tUVQyWW1SdThhUmVFVkFxLS1aYnpTNGw5THU1SjBiQ1h5Ny1HQlREdkQ1WnZIZTlfdmtNMy1ranNVWW9vY2k0NjNoOGJrMWcyaFlpTzFMTW8tTElHaTl6N0RyM0NQZ0ZjZG12SVQ0emNVaVZSUm9sdkNEbTdTZEVDTXpMYXdCM1BjS0tTVGwydnd2akZRZ2Zab0Z3WjM0aGpzc1NzWmc2REdpTzhSZw?oc=5",
     "source_url": "https://www.anyang.go.kr",
     "text": "우리동 소식 목록 - 달안동 - 동안구청  우리동 소식 목록 - 달안동 - 동안구청    안양시청 "
+   },
+   {
+    "title": "동행정복지센터공지",
+    "source": "goyang.go.kr",
+    "date": "2026-11-02",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVEpkUTRqUVdKa19IenRsX3I2ODdCZTZ4V3lZWDV5dzRBc2xTUEVGU3hzdzllSUZyR3YtNzQ0NU5vd2txcnJBWEdzOWkxcHIyTEpWa0VKQjU3UjZ1UWtKWjBrNVRySmhuTG0tcGF3b05iOTFlUXRSdDl2YkJKNXY1VS15YWNZWE1nUlNNZDJtdTBzZ2lDc3RzbjZmVC1NaTA3Y1NWSFI3Q1RZcnNzZ25SU1loLTA5YkMwMnhnY0xR?oc=5",
+    "source_url": "https://www.goyang.go.kr",
+    "text": "동행정복지센터공지  동행정복지센터공지    고양특례시청 "
    },
    {
     "title": "동행정복지센터공지",
