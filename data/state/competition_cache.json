@@ -3799,9 +3799,9 @@
   "rank1_req": 25,
   "rank1_avg": 5.0,
   "rank1_max": 3.0,
-  "score_min": null,
-  "score_max": null,
-  "score_avg": null,
+  "score_min": 0,
+  "score_max": 61,
+  "score_avg": 27.2,
   "available": true
  },
  "apt:2026000547:2026000547": {
@@ -4133,6 +4133,39 @@
   "available": true
  },
  "apt:2026000610:2026000610": {
+  "types": [],
+  "rank1_supply": null,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": false
+ },
+ "apt:2026000646:2026000646": {
+  "types": [],
+  "rank1_supply": null,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": false
+ },
+ "apt:2026000645:2026000645": {
+  "types": [],
+  "rank1_supply": null,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": false
+ },
+ "apt:2026000640:2026000640": {
   "types": [],
   "rank1_supply": null,
   "rank1_req": null,
