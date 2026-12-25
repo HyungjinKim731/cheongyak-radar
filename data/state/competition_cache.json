@@ -3865,9 +3865,9 @@
   "rank1_req": 2257,
   "rank1_avg": 24.53,
   "rank1_max": 64.11,
-  "score_min": null,
-  "score_max": null,
-  "score_avg": null,
+  "score_min": 0,
+  "score_max": 69,
+  "score_avg": 30.3,
   "available": true
  },
  "apt:2026000618:2026000618": {
@@ -3913,9 +3913,9 @@
   "rank1_req": 140,
   "rank1_avg": 14.0,
   "rank1_max": 11.0,
-  "score_min": null,
-  "score_max": null,
-  "score_avg": null,
+  "score_min": 0,
+  "score_max": 64,
+  "score_avg": 27.9,
   "available": true
  },
  "remndr:2026910315:2026910315": {

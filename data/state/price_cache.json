@@ -6998,5 +6998,202 @@
     "SPSPLY_HSHLDCO": 0
    }
   ]
+ },
+ "apt:2026000652:2026000652": {
+  "v": 2,
+  "models": [
+   {
+    "HOUSE_TY": "036.8514G",
+    "SUPLY_AR": "46.7026",
+    "LTTOT_TOP_AMOUNT": "53900",
+    "SUPLY_HSHLDCO": 2,
+    "SPSPLY_HSHLDCO": 0
+   },
+   {
+    "HOUSE_TY": "059.9569A",
+    "SUPLY_AR": "75.2933",
+    "LTTOT_TOP_AMOUNT": "99600",
+    "SUPLY_HSHLDCO": 12,
+    "SPSPLY_HSHLDCO": 16
+   },
+   {
+    "HOUSE_TY": "061.3222B",
+    "SUPLY_AR": "76.6617",
+    "LTTOT_TOP_AMOUNT": "94500",
+    "SUPLY_HSHLDCO": 3,
+    "SPSPLY_HSHLDCO": 5
+   },
+   {
+    "HOUSE_TY": "073.0879C",
+    "SUPLY_AR": "91.2233",
+    "LTTOT_TOP_AMOUNT": "115600",
+    "SUPLY_HSHLDCO": 2,
+    "SPSPLY_HSHLDCO": 1
+   },
+   {
+    "HOUSE_TY": "073.0211D",
+    "SUPLY_AR": "90.9406",
+    "LTTOT_TOP_AMOUNT": "112200",
+    "SUPLY_HSHLDCO": 2,
+    "SPSPLY_HSHLDCO": 3
+   },
+   {
+    "HOUSE_TY": "073.1482H",
+    "SUPLY_AR": "91.0863",
+    "LTTOT_TOP_AMOUNT": "117100",
+    "SUPLY_HSHLDCO": 2,
+    "SPSPLY_HSHLDCO": 1
+   },
+   {
+    "HOUSE_TY": "073.0879P",
+    "SUPLY_AR": "91.2233",
+    "LTTOT_TOP_AMOUNT": "135400",
+    "SUPLY_HSHLDCO": 2,
+    "SPSPLY_HSHLDCO": 0
+   },
+   {
+    "HOUSE_TY": "079.0764F",
+    "SUPLY_AR": "98.2581",
+    "LTTOT_TOP_AMOUNT": "115100",
+    "SUPLY_HSHLDCO": 3,
+    "SPSPLY_HSHLDCO": 4
+   },
+   {
+    "HOUSE_TY": "079.0764P",
+    "SUPLY_AR": "98.2581",
+    "LTTOT_TOP_AMOUNT": "138700",
+    "SUPLY_HSHLDCO": 1,
+    "SPSPLY_HSHLDCO": 0
+   },
+   {
+    "HOUSE_TY": "084.9768E",
+    "SUPLY_AR": "105.2847",
+    "LTTOT_TOP_AMOUNT": "129700",
+    "SUPLY_HSHLDCO": 4,
+    "SPSPLY_HSHLDCO": 12
+   },
+   {
+    "HOUSE_TY": "084.9768P",
+    "SUPLY_AR": "105.2847",
+    "LTTOT_TOP_AMOUNT": "156200",
+    "SUPLY_HSHLDCO": 2,
+    "SPSPLY_HSHLDCO": 0
+   }
+  ]
+ },
+ "apt:2026000608:2026000608": {
+  "v": 2,
+  "models": [
+   {
+    "HOUSE_TY": "059.9800A",
+    "SUPLY_AR": "81.4100",
+    "LTTOT_TOP_AMOUNT": "244760",
+    "SUPLY_HSHLDCO": 55,
+    "SPSPLY_HSHLDCO": 70
+   },
+   {
+    "HOUSE_TY": "059.9900B",
+    "SUPLY_AR": "81.3400",
+    "LTTOT_TOP_AMOUNT": "245780",
+    "SUPLY_HSHLDCO": 68,
+    "SPSPLY_HSHLDCO": 86
+   },
+   {
+    "HOUSE_TY": "080.7200A",
+    "SUPLY_AR": "107.9700",
+    "LTTOT_TOP_AMOUNT": "321360",
+    "SUPLY_HSHLDCO": 3,
+    "SPSPLY_HSHLDCO": 2
+   },
+   {
+    "HOUSE_TY": "080.6200B",
+    "SUPLY_AR": "108.3900",
+    "LTTOT_TOP_AMOUNT": "319330",
+    "SUPLY_HSHLDCO": 9,
+    "SPSPLY_HSHLDCO": 9
+   },
+   {
+    "HOUSE_TY": "084.9800A",
+    "SUPLY_AR": "113.0700",
+    "LTTOT_TOP_AMOUNT": "346790",
+    "SUPLY_HSHLDCO": 231,
+    "SPSPLY_HSHLDCO": 281
+   },
+   {
+    "HOUSE_TY": "084.9900B",
+    "SUPLY_AR": "114.5000",
+    "LTTOT_TOP_AMOUNT": "347710",
+    "SUPLY_HSHLDCO": 368,
+    "SPSPLY_HSHLDCO": 453
+   },
+   {
+    "HOUSE_TY": "084.9600C",
+    "SUPLY_AR": "114.1800",
+    "LTTOT_TOP_AMOUNT": "345020",
+    "SUPLY_HSHLDCO": 13,
+    "SPSPLY_HSHLDCO": 12
+   },
+   {
+    "HOUSE_TY": "099.9800A",
+    "SUPLY_AR": "133.3300",
+    "LTTOT_TOP_AMOUNT": "400900",
+    "SUPLY_HSHLDCO": 71,
+    "SPSPLY_HSHLDCO": 10
+   },
+   {
+    "HOUSE_TY": "114.9200A",
+    "SUPLY_AR": "152.1400",
+    "LTTOT_TOP_AMOUNT": "429870",
+    "SUPLY_HSHLDCO": 8,
+    "SPSPLY_HSHLDCO": 0
+   },
+   {
+    "HOUSE_TY": "114.9700B",
+    "SUPLY_AR": "154.7000",
+    "LTTOT_TOP_AMOUNT": "453460",
+    "SUPLY_HSHLDCO": 26,
+    "SPSPLY_HSHLDCO": 5
+   },
+   {
+    "HOUSE_TY": "114.9800C",
+    "SUPLY_AR": "153.8600",
+    "LTTOT_TOP_AMOUNT": "423110",
+    "SUPLY_HSHLDCO": 4,
+    "SPSPLY_HSHLDCO": 0
+   },
+   {
+    "HOUSE_TY": "130.9600A",
+    "SUPLY_AR": "173.8600",
+    "LTTOT_TOP_AMOUNT": "480780",
+    "SUPLY_HSHLDCO": 10,
+    "SPSPLY_HSHLDCO": 2
+   },
+   {
+    "HOUSE_TY": "130.8900C",
+    "SUPLY_AR": "173.8300",
+    "LTTOT_TOP_AMOUNT": "472820",
+    "SUPLY_HSHLDCO": 5,
+    "SPSPLY_HSHLDCO": 0
+   }
+  ]
+ },
+ "remndr:2026930054:2026930054": {
+  "v": 2,
+  "models": [
+   {
+    "HOUSE_TY": "042.7600C",
+    "SUPLY_AR": "69.8670",
+    "LTTOT_TOP_AMOUNT": "66100",
+    "SUPLY_HSHLDCO": 1,
+    "SPSPLY_HSHLDCO": 0
+   },
+   {
+    "HOUSE_TY": "043.2110D",
+    "SUPLY_AR": "70.6039",
+    "LTTOT_TOP_AMOUNT": "68700",
+    "SUPLY_HSHLDCO": 0,
+    "SPSPLY_HSHLDCO": 1
+   }
+  ]
  }
 }
