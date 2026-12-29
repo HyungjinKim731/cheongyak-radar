@@ -4392,5 +4392,75 @@
   "score_max": null,
   "score_avg": null,
   "available": true
+ },
+ "apt:2026000642:2026000642": {
+  "types": [],
+  "rank1_supply": null,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": false
+ },
+ "remndr:2026930052:2026930052": {
+  "types": [],
+  "rank1_supply": null,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": false
+ },
+ "remndr:2026910327:2026910327": {
+  "types": [
+   {
+    "type": "084.9409A",
+    "supply": 56,
+    "req": 0,
+    "rates": {}
+   },
+   {
+    "type": "084.9708B",
+    "supply": 33,
+    "req": 0,
+    "rates": {}
+   },
+   {
+    "type": "084.9894C",
+    "supply": 39,
+    "req": 0,
+    "rates": {}
+   }
+  ],
+  "rank1_supply": 128,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": true
+ },
+ "remndr:2026910326:2026910326": {
+  "types": [
+   {
+    "type": "084.8861A",
+    "supply": 156,
+    "req": 0,
+    "rates": {}
+   }
+  ],
+  "rank1_supply": 156,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": true
  }
 }
