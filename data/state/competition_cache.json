@@ -4394,15 +4394,25 @@
   "available": true
  },
  "apt:2026000642:2026000642": {
-  "types": [],
-  "rank1_supply": null,
-  "rank1_req": null,
-  "rank1_avg": null,
+  "types": [
+   {
+    "type": "049.9922",
+    "supply": 229,
+    "req": 15,
+    "rates": {
+     "해당지역": "(△228)",
+     "기타지역": "(△214)"
+    }
+   }
+  ],
+  "rank1_supply": 229,
+  "rank1_req": 15,
+  "rank1_avg": 0.07,
   "rank1_max": null,
   "score_min": null,
   "score_max": null,
   "score_avg": null,
-  "available": false
+  "available": true
  },
  "remndr:2026930052:2026930052": {
   "types": [],
@@ -4462,5 +4472,27 @@
   "score_max": null,
   "score_avg": null,
   "available": true
+ },
+ "apt:2026000648:2026000648": {
+  "types": [],
+  "rank1_supply": null,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": false
+ },
+ "remndr:2026930054:2026930054": {
+  "types": [],
+  "rank1_supply": null,
+  "rank1_req": null,
+  "rank1_avg": null,
+  "rank1_max": null,
+  "score_min": null,
+  "score_max": null,
+  "score_avg": null,
+  "available": false
  }
 }
