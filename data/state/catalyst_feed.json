@@ -239,5 +239,27 @@
   "org": "서울시",
   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jMnV6R29Ta2VSNU9uS19Tc1hiSlItUHAzNTRfeS1CWFZSZm5tM1VBeVhYdjhPWHBqcXE0T0lQa3czZWhOcHJoT1dZcTBfaWVWaXcxSjl2ME0?oc=5",
   "source_url": "https://mediahub.seoul.go.kr"
+ },
+ "인주~염치 고속도로 31일 개통": {
+  "kind": "도로",
+  "stage": "개통",
+  "stage_i": 4,
+  "places": [],
+  "title": "인주~염치 고속도로 31일 개통",
+  "date": "2026-12-29",
+  "org": "정책브리핑",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdW90MmlDclE0OGpWQ21GUnNiY0dHSGFic29telhSekJVNHNMa0tWNzIyRG9LQWdEUGVJYU1OUmJzT1JRcWZNajVNWjRfdkN5ZGlaVnFmS05UVlBpZ19UaUxjaEVvY2VxaHVoVGpuQ0NXd2xxN0VDSHdsejJUdHBvcXg3Y0VIRXh0c1hETTRacHloZw?oc=5",
+  "source_url": "https://www.korea.kr"
+ },
+ "양산도시철도 12월 31일 개통, '양산 북정↔노포' 55분→25분으로 30분 단축": {
+  "kind": "철도·지하철",
+  "stage": "개통",
+  "stage_i": 4,
+  "places": [],
+  "title": "양산도시철도 12월 31일 개통, '양산 북정↔노포' 55분→25분으로 30분 단축",
+  "date": "2026-12-29",
+  "org": "정책브리핑",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZzlBVEpnNEZ3X2NhRnVudjBaUEk3VXR2RlRMY19QMHFQXzRzdnVoNjJ3VHNhZDA0MlRRZDFyc0p2OEQydmhnRld3dEYzZEpwSERqazd4WE5FYTB0NGlJSmU5dzZOU29tYnFjNkhYX3ZhNV9PbFVMcHdidUJ1YnluV2JKNTJmM3A5OXlOY3ZaRTl6OFBs?oc=5",
+  "source_url": "https://www.korea.kr"
  }
 }
